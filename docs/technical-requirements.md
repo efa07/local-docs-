@@ -27,6 +27,12 @@ Exercise the actual local JWT decoder and security path with controlled test key
 
 Verify the deployed issuer and signing-key lifecycle, audience under D-B and the final integration contract, tenant membership and active-tenant authorization, tenant-scoped roles and permissions, token expiration, revocation, key rotation and changes to membership or roles. Verify authenticated gateway forwarding, rejection of forged forwarding or untrusted claims, and service-to-service trust with an explicitly attributed actor where the operation requires one. Require actual positive and negative integration evidence against the deployed chain, including fail-closed behavior for stale or unavailable required trust. Preserve exact issuer and subject, including the approved provisional 255-Unicode-scalar subject ceiling, and preserve historical identity semantics across issuer continuity decisions. Unknown historical provenance stays unknown. No delegation or client-supplied maker attribution is allowed in M1. The [BO-M1-05 technical resolution](m1-technical-decision-resolution.md) and [candidate dossier](m1-bo-05-candidate-tenant-enrollment-provider-dossier.md) retain the production design conditions and missing evidence.
 
+### M1 attribution and M6 provider assurance
+
+M1 must prove exact issuer/subject preservation where used, tenant and maker-checker enforcement, auditable original-maker attribution and fail-closed correction and publication when provenance is unavailable. Use on-engine persistence and applicable assembled application evidence along with the local JWT path and isolated synthetic fixtures. A future enabled correction path must obtain its maker from an authoritative owning-domain record. The test identity path supplies no production maker or enrollment evidence.
+
+M6, after M5, supplies actual ERP adapter compatibility, live tenant-to-issuer enrollment, membership/scoped-role issuance and withdrawal, provider subject continuity, key lifecycle and gateway forwarding. Provider-specific production trust, enrollment custody and status mechanisms do not gate standalone development or M5 functional completion. See the [81-case milestone index](m1-bo-05-verification-milestone-classification.md). M5 completion grants no production release.
+
 ## Financial and persistence controls
 
 - Enforce tenant isolation, role- and permission-based authorization, maker-checker and prohibition of self-approval at the application and resource boundaries. Prohibit unauthorized write-offs.

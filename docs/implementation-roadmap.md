@@ -52,6 +52,10 @@ The seven domains remain payroll management and processing, employee advances, p
 - **Acceptance and evidence.** Verify actual trusted issuer/signing keys, audience per contract and D-B, tenant/role and gateway boundaries, issuer-plus-subject preservation and historical readback, expiration, revocation, key rotation and membership/role changes. Run independently reviewed positive and negative integration tests against the real trusted chain, including removed membership, wrong tenant, and an unavailable or stale trust source. Verify that deployment rejects the placeholder.
 - **Deferred work and production implications.** Other ERP integrations remain separately scoped. M6 evidence is a prerequisite for production release. Final release also requires applicable operational, database, security and financial-control acceptance and explicit Business Owner authorization.
 
+## BO-M1-05 verification across milestones
+
+Use the [81-case milestone index](m1-bo-05-verification-milestone-classification.md) against the unchanged reviewed BO-M1-05 plan. M1 retains standalone identity, local JWT, tenant isolation, exact attribution, original-maker safeguards, maker-checker, audited transactions and applicable MySQL/assembled acceptance. M6 supplies the real enrollment, lifecycle and provider/gateway assurance after M5. Conditional cases require authoritative applicability evidence. The production admission stop and the requirement for a separate release remain in force. The [pending BO-M1-04 decision](m1-technical-decision-resolution.md#business-owner-decision--finite-audit-inspection) is separate from M1 bounded application-history acceptance. Proposed M1 work packages are in the [implementation plan](implementation-plan.md#proposed-m1-implementation-and-verification-packages).
+
 ## Acceptance states to record separately
 
 | State | Evidence required |

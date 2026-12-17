@@ -579,6 +579,12 @@ The Business Owner owns scope, material product decisions and final acceptance. 
 
 **Disposition.** M1 OPEN / BLOCKED. TI-01 MySQL verification NOT VERIFIED. M2 NOT AUTHORIZED. Existing open items and evidence requirements remain. The 81 BO-M1-05 acceptance cases remain NOT RUN. This entry records documentation direction only.
 
+## M1/M6 scope reconciliation and pending offline custody decision
+
+This planning update applies the 17 December governance and identity reconciliation below. Current responsibility, recommendation, advisory review, evidence, acceptance and execution records remain separate. The [81-case milestone index](m1-bo-05-verification-milestone-classification.md) classifies the original plan cases without changing the reviewed technical design, stop conditions or execution status. Standalone M1 requirements remain mandatory within their approved scope. Live ERP production identity integration belongs to M6 after M5.
+
+BO-M1-04 offline scope remains **PENDING**. See the [pending BO-M1-04 decision](m1-technical-decision-resolution.md#business-owner-decision--finite-audit-inspection); the approved D-A bounded history scope remains in force. The [six proposed M1 packages](implementation-plan.md#proposed-m1-implementation-and-verification-packages) are planning boundaries only. They authorize no implementation, operation or acceptance.
+
 ## Governance and identity reconciliation — 17 December 2026
 
 This entry controls the reading of earlier decisions, including D-A–F, recovery D1–D6 and the dated adoption records. Apply the [current T1 closure criteria](m1-acceptance-scope-decision-matrix.md#9-exact-t1-closure-criteria).
