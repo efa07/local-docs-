@@ -579,11 +579,19 @@ The Business Owner owns scope, material product decisions and final acceptance. 
 
 **Disposition.** M1 OPEN / BLOCKED. TI-01 MySQL verification NOT VERIFIED. M2 NOT AUTHORIZED. Existing open items and evidence requirements remain. The 81 BO-M1-05 acceptance cases remain NOT RUN. This entry records documentation direction only.
 
-## M1/M6 scope reconciliation and pending offline custody decision
+## M1/M6 scope reconciliation and offline custody decision
 
 This planning update applies the 17 December governance and identity reconciliation below. Current responsibility, recommendation, advisory review, evidence, acceptance and execution records remain separate. The [81-case milestone index](m1-bo-05-verification-milestone-classification.md) classifies the original plan cases without changing the reviewed technical design, stop conditions or execution status. Standalone M1 requirements remain mandatory within their approved scope. Live ERP production identity integration belongs to M6 after M5.
 
-BO-M1-04 offline scope remains **PENDING**. See the [pending BO-M1-04 decision](m1-technical-decision-resolution.md#business-owner-decision--finite-audit-inspection); the approved D-A bounded history scope remains in force. The [six proposed M1 packages](implementation-plan.md#proposed-m1-implementation-and-verification-packages) are planning boundaries only. They authorize no implementation, operation or acceptance.
+### BO-M1-04 — Exceptional offline inspection
+
+**Business Owner decision: ACCEPTED IN PRINCIPLE.** Exceptional offline inspection is accepted as the finite terminal boundary for M1 audit evidence inspection, subject to custody, integrity, access-control and recovery capabilities being designed and demonstrated before M1 acceptance. The earlier option 3 evaluation record and the approved D-A bounded application-history and successful-read auditing scope are preserved. See the [BO-M1-04 decision and conditions](m1-technical-decision-resolution.md#business-owner-decision--finite-audit-inspection).
+
+The required evidence covers a transaction-consistent snapshot under explicit authorization, preservation of the original snapshot, inspection of a verified read-only copy and identification of the source, schema, capture scope and capture window. Record the manifest, integrity digests, omissions and successful, empty and failed inspections in a separate tamper-evident inventory with an independent integrity anchor. Demonstrate tenant-restricted access, encryption, appropriately scoped extracts, integrity verification, actual accountable custody and inspection, and recovery for missing, lost or compromised artifacts and keys before M1 acceptance.
+
+Residual risks include source compromise or omission before capture, operator or custodian misconduct, artifact or key loss or compromise, and terminal access outside application-level observation. Designing and demonstrating the required capabilities remains open work under current project governance.
+
+This decision authorizes no snapshot creation, database access, capture, restore, inspection, infrastructure provisioning, credential creation or grant changes. BO-M1-04 and T1 remain open. No operational readiness, M1 acceptance or release is established or authorized. The [six proposed M1 packages](implementation-plan.md#proposed-m1-implementation-and-verification-packages) remain planning boundaries only.
 
 ## Governance and identity reconciliation — 17 December 2026
 
