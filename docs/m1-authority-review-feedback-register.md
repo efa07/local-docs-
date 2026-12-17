@@ -1,5 +1,7 @@
 # EFS M1 authority review feedback register
 
+> **Governance reconciliation, 17 December 2026.** Named authority, institutional sign-off, mandate and external ratification fields below are historical and non-operative as EFS approval stages. The [current governance](m1-review-governance-model.md#current-governance--17-december-2026) applies. Preserve all recorded Business Owner decisions, substantive evidence requirements, operational controls and applicable execution boundaries.
+
 ## 1. Review reference and purpose
 
 Review reference: **EFS-M1-T1**; item identifiers **O-01–O-22** are inherited from the [formal authority review package](m1-authority-review-package.md), §7. This register captures independent authority feedback, conditions, objections, resolution evidence and eventual ratification. It records no newly received institutional authority feedback or approval. The separate Business Owner recovery-scope decisions are recorded in §11; the six Business Owner **APPROVED** business principles/scope BO-M1-01–06 are recorded separately in §12. Neither set closes an O-item.

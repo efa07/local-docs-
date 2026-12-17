@@ -1,5 +1,7 @@
 # Independent advisory review — M1 HIGH-finding remediation proposal
 
+> **Governance reconciliation, 17 December 2026.** Named authority, institutional sign-off, mandate and external ratification fields below are historical and non-operative as EFS approval stages. The [current governance](m1-review-governance-model.md#current-governance--17-december-2026) applies. Preserve all recorded Business Owner decisions, substantive evidence requirements, operational controls and applicable execution boundaries.
+
 **Date:** 15 December 2026 (Africa/Addis_Ababa). **Reviewer:** Codex, AI technical reviewer. **Object:** [HIGH-finding remediation proposal](m1-acceptance-criteria-high-findings-remediation-proposal.md) for F-01, F-03, F-09 and F-10. This is a source-based advisory challenge, **not** institutionally independent Technical, Security or Infrastructure approval. Codex also prepared the proposal in an earlier task; its recommendations have no authority merely because they appear in a repository document.
 
 ## 1. Scope and evidence

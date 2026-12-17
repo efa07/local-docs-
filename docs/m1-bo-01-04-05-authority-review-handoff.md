@@ -1,5 +1,7 @@
 # M1 authority-review handoff — BO-M1-01, BO-M1-04 and BO-M1-05
 
+> **Governance reconciliation, 17 December 2026.** Named authority, institutional sign-off, mandate and external ratification fields below are historical and non-operative as EFS approval stages. The [current governance](m1-review-governance-model.md#current-governance--17-december-2026) applies. Preserve all recorded Business Owner decisions, substantive evidence requirements, operational controls and applicable execution boundaries.
+
 **Prepared:** 16 December 2026. **Purpose:** request independent human Technical (TA), Security (SA), IAM and Infrastructure (IA) review of unresolved questions. This is a documentary request, not an approval, assignment, design selection, execution release or verification result. Reviewers, mandates, operator and custodians remain **UNASSIGNED**. Return a dated, attributable disposition with evidence references, conditions and remaining questions for each request; silence is not approval.
 
 ## Authority and state

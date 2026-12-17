@@ -1,5 +1,7 @@
 # EFS M1 acceptance criteria decision register
 
+> **Governance reconciliation, 17 December 2026.** Named authority, institutional sign-off, mandate and external ratification fields below are historical and non-operative as EFS approval stages. The [current governance](m1-review-governance-model.md#current-governance--17-december-2026) applies. Preserve all recorded Business Owner decisions, substantive evidence requirements, operational controls and applicable execution boundaries.
+
 Prepared **15 December 2026** (Africa/Addis_Ababa). **Status update:** BO-M1-01–06 are now **Business Owner APPROVED — 15 December 2026** for the business principles/scope in §“Business Owner disposition overlay” below. The original 21 entries retain their alternatives, source facts and pending technical/evidence questions; no technical design disposition, operation release, verification result or milestone closure is recorded. This register extracts unresolved criteria from the [authority action package](m1-authority-action-package.md), [D1–D6 readiness assessment](m1-d1-d6-authority-readiness-assessment.md), [acceptance matrix](m1-acceptance-scope-decision-matrix.md), [authority review package](m1-authority-review-package.md), [feedback register](m1-authority-review-feedback-register.md), [recovery package](m1-mysql-acceptance-recovery-authorization.md), and [Review 04](m1-evidence-review-04-mysql-quarantine-verification.md). Source inspection below is static; **no test or MySQL operation was run for this register**.
 
 ## Use and governance

@@ -1,5 +1,7 @@
 # EFS M1 formal authority review package
 
+> **Governance reconciliation, 17 December 2026.** Named authority, institutional sign-off, mandate and external ratification fields below are historical and non-operative as EFS approval stages. The [current governance](m1-review-governance-model.md#current-governance--17-december-2026) applies. Preserve all recorded Business Owner decisions, substantive evidence requirements, operational controls and applicable execution boundaries.
+
 Prepared: 14 December 2026. **For review — no cross-authority ratification granted.**
 
 ## 1. Review purpose and current status

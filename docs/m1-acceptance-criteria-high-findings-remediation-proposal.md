@@ -1,5 +1,7 @@
 # M1 acceptance criteria — revised proposal for four HIGH findings
 
+> **Governance reconciliation, 17 December 2026.** Named authority, institutional sign-off, mandate and external ratification fields below are historical and non-operative as EFS approval stages. The [current governance](m1-review-governance-model.md#current-governance--17-december-2026) applies. Preserve all recorded Business Owner decisions, substantive evidence requirements, operational controls and applicable execution boundaries.
+
 **Prepared:** 15 December 2026, Africa/Addis_Ababa. **Status:** revised proposal for human review; no design approval, code authorization, verification result or M1 acceptance. **Scope:** F-01, F-03, F-09 and F-10, all retained as **HIGH** in the [original independent review](m1-acceptance-criteria-independent-review.md). This revision responds to [the independent advisory review of this proposal](m1-acceptance-criteria-high-findings-independent-review.md), including IR-01–IR-06. It does not edit that review, the [21-decision register](m1-acceptance-criteria-decision-register.md), the [authority action package](m1-authority-action-package.md), or any formal decision record. The prior register, proposal and AI review were Codex-authored; none is independent institutional authority review.
 
 ## Revision history and executive recommendation

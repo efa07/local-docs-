@@ -6,6 +6,12 @@ Use the [M1–M6 roadmap](implementation-roadmap.md) and [standalone identity re
 
 The [M1 scope matrix](m1-acceptance-scope-decision-matrix.md) controls current standalone acceptance. Future placeholder work must preserve the current reject-by-default controls, demonstrate production exclusion and use explicit test actors with caller-supplied identity rejected. Outstanding BO-M1-05 requirements remain in the [technical resolution](m1-technical-decision-resolution.md) and [production prerequisite plan](m1-bo-05-prerequisite-architecture-evidence-plan.md). Keep historical implementation and test records scoped to their revisions. M1 OPEN / BLOCKED. TI-01 MySQL verification NOT VERIFIED. M2 NOT AUTHORIZED. Require a separate release for implementation and verification.
 
+## BO-M1-05 authorization and execution status — 17 December 2026
+
+Efa first authorized preparation of a narrow plan under BO-M1-05-05. A later explicit Business Owner instruction conditionally authorized implementation against the reviewed 16 December plan, blob `8f1f5744399c3cf1744fec38ac049fa239e91963`, subject to its stop rules. The attempt stopped before any implementation edits. The plan’s original “Implementation NOT AUTHORIZED” text records its preparation baseline. The later instruction and stop outcome are recorded separately in the [prerequisite evidence plan](m1-bo-05-prerequisite-architecture-evidence-plan.md#baseline-decisions-and-evidence-labels).
+
+Implementation remains blocked under that conditional authorization. Evidence is still missing for authoritative tenant/issuer enrollment, provider subject compatibility, status and withdrawal, evidence custody, and original-action maker provenance. Supported MySQL and operational verification remain separate gates. The deferral to M6 grants no implementation release or permission to resume the stopped plan. The standalone placeholder needs its own scoped authorization. All 81 BO-M1-05 acceptance cases remain **NOT RUN**.
+
 ## Completed milestone: initialization
 
 Create the approved Spring Boot skeleton, Maven wrapper, MySQL and inert RabbitMQ properties, health-only security, isolated tests, and documentation. Do not add business APIs, financial entities, migrations, inter-service integrations, Dockerfile, or Jenkinsfile.

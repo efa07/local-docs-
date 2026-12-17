@@ -1,5 +1,7 @@
 # EFS M1 — Authority assignment and action package
 
+> **Governance reconciliation, 17 December 2026.** Named authority, institutional sign-off, mandate and external ratification fields below are historical and non-operative as EFS approval stages. The [current governance](m1-review-governance-model.md#current-governance--17-december-2026) applies. Preserve all recorded Business Owner decisions, substantive evidence requirements, operational controls and applicable execution boundaries.
+
 Prepared: **15 December 2026**, Africa/Addis_Ababa. Reference: **EFS-M1-AUTHORITY-ACTIONS-01**. Status: **PENDING — requests and response templates only**.
 
 **Later BO decision cross-reference — 15 December 2026:** BO-M1-01–06 Business Owner **APPROVED** principles/scope in the [dated planning log](planning-decision-log.md). The 33 request rows below retain their original questions and pending TA/SA/IA responses; the final addendum explains where BO principles now constrain TA-06, SA-07 and TA-07. No request, G/X stage or result is closed.

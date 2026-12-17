@@ -1,5 +1,7 @@
 # Independent challenge of the M1 acceptance criteria decision register
 
+> **Governance reconciliation, 17 December 2026.** Named authority, institutional sign-off, mandate and external ratification fields below are historical and non-operative as EFS approval stages. The [current governance](m1-review-governance-model.md#current-governance--17-december-2026) applies. Preserve all recorded Business Owner decisions, substantive evidence requirements, operational controls and applicable execution boundaries.
+
 **Date:** 15 December 2026 (Africa/Addis_Ababa). **Scope:** read-only documentary/source review of [the 21-entry register](m1-acceptance-criteria-decision-register.md), its cited M1 governance/acceptance records and relevant Java, SQL, test and local-helper source. **Reviewer role:** Codex, an AI technical reviewer. Codex authored the register in the preceding task; this is a deliberate critical re-review, **not organizationally independent human Technical, Security or Infrastructure approval**. Earlier AI recommendations were challenged rather than accepted as authority.
 
 ## 1. Context recovery

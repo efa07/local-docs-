@@ -1,5 +1,7 @@
 # EFS M1 MySQL acceptance environment — recovery authorization package
 
+> **Governance reconciliation, 17 December 2026.** Named authority, institutional sign-off, mandate and external ratification fields below are historical and non-operative as EFS approval stages. The [current governance](m1-review-governance-model.md#current-governance--17-december-2026) applies. Preserve all recorded Business Owner decisions, substantive evidence requirements, operational controls and applicable execution boundaries.
+
 Prepared: **15 December 2026**. Package reference: **EFS-M1-MYSQL-RECOVERY**. Business Owner decisions recorded: **15 December 2026**. **Business scope approved as below — no recovery, provisioning, connection or write execution release granted.**
 
 ## 1. Purpose, authority and current status

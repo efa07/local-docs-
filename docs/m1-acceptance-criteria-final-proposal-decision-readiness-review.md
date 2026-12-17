@@ -1,5 +1,7 @@
 # Final advisory review — M1 remediation proposal decision readiness
 
+> **Governance reconciliation, 17 December 2026.** Named authority, institutional sign-off, mandate and external ratification fields below are historical and non-operative as EFS approval stages. The [current governance](m1-review-governance-model.md#current-governance--17-december-2026) applies. Preserve all recorded Business Owner decisions, substantive evidence requirements, operational controls and applicable execution boundaries.
+
 **Date:** 15 December 2026 (Africa/Addis_Ababa). **Reviewer:** Codex, AI source-based advisory reviewer. **Object:** [latest M1 HIGH-findings proposal](m1-acceptance-criteria-high-findings-remediation-proposal.md). **Recommendation: ACCEPT WITH CONDITIONS as a Business Owner decision agenda.** This is not Technical, Security or Infrastructure approval, implementation authorization, an executed verification result, or T1/M1 acceptance. Codex contributed to earlier proposal/review iterations; the alternatives below are challenged against source and approved scope, not treated as authoritative because they were previously suggested.
 
 ## 1. Scope and evidence inspected

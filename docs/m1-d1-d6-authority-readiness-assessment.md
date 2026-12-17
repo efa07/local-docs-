@@ -1,5 +1,7 @@
 # EFS M1 — D1–D6 authority readiness and dependency assessment
 
+> **Governance reconciliation, 17 December 2026.** Named authority, institutional sign-off, mandate and external ratification fields below are historical and non-operative as EFS approval stages. The [current governance](m1-review-governance-model.md#current-governance--17-december-2026) applies. Preserve all recorded Business Owner decisions, substantive evidence requirements, operational controls and applicable execution boundaries.
+
 Assessment date: **15 December 2026**, Africa/Addis_Ababa. Workspace: `/home/server/fms-saas/employee-finance-service` (confirmed by `pwd`). Assessment status: **PENDING AUTHORITY** — Business Owner scope is recorded, but reviewers, separate-target evidence and operation releases remain outstanding.
 
 ## 1. Executive determination and scope

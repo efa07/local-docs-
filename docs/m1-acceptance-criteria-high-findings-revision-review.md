@@ -1,5 +1,7 @@
 # Independent advisory validation — revised M1 HIGH-findings remediation proposal
 
+> **Governance reconciliation, 17 December 2026.** Named authority, institutional sign-off, mandate and external ratification fields below are historical and non-operative as EFS approval stages. The [current governance](m1-review-governance-model.md#current-governance--17-december-2026) applies. Preserve all recorded Business Owner decisions, substantive evidence requirements, operational controls and applicable execution boundaries.
+
 **Review date:** 15 December 2026 (Africa/Addis_Ababa). **Reviewer:** Codex, source-based AI advisory reviewer. **Object:** [revised proposal](m1-acceptance-criteria-high-findings-remediation-proposal.md). **Recommendation: ACCEPT WITH CONDITIONS for Business Owner consideration**, not design approval, institutional authority approval, implementation authorization, successful verification, or acceptance closure. Codex authored earlier related documents; this review challenges that prior approach and does not claim organizational independence.
 
 ## 1. Scope, sources and evidence limits

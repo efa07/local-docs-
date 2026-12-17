@@ -1,5 +1,7 @@
 # EFS T1 ratification-readiness assessment
 
+> **Governance reconciliation, 17 December 2026.** Named authority, institutional sign-off, mandate and external ratification fields below are historical and non-operative as EFS approval stages. The [current governance](m1-review-governance-model.md#current-governance--17-december-2026) applies. Preserve all recorded Business Owner decisions, substantive evidence requirements, operational controls and applicable execution boundaries.
+
 Assessment date: 14 December 2026. Independent architecture, security and financial-controls review of existing repository material; not a formal approval by any project authority.
 
 ## 1. Executive assessment

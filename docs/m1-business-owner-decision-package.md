@@ -1,5 +1,7 @@
 # M1 Business Owner decision package — six separate decisions
 
+> **Governance reconciliation, 17 December 2026.** Named authority, institutional sign-off, mandate and external ratification fields below are historical and non-operative as EFS approval stages. The [current governance](m1-review-governance-model.md#current-governance--17-december-2026) applies. Preserve all recorded Business Owner decisions, substantive evidence requirements, operational controls and applicable execution boundaries.
+
 **Prepared:** 15 December 2026 (Africa/Addis_Ababa). **Status update, 15 December 2026:** The Business Owner **APPROVED** BO-M1-01–06 as the business principles and scope recorded in the dated disposition below. The original options and recommendations remain below as the pre-decision agenda; no technical design option, implementation, operation, verification result or M1 acceptance is approved by this update. **Decision maker:** Business Owner (individual name **UNASSIGNED** in these records). Institutional Technical (TA), Security (SA), Infrastructure (IA), IAM, operator and evidence/credential custodians: **UNASSIGNED** until their mandates are recorded. Codex/ChatGPT supply advice, not institutional approval.
 
 ## Purpose, executive summary and present state

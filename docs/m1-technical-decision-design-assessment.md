@@ -1,5 +1,7 @@
 # M1 technical decision-design assessment — BO-M1-01–06
 
+> **Governance reconciliation, 17 December 2026.** Named authority, institutional sign-off, mandate and external ratification fields below are historical and non-operative as EFS approval stages. The [current governance](m1-review-governance-model.md#current-governance--17-december-2026) applies. Preserve all recorded Business Owner decisions, substantive evidence requirements, operational controls and applicable execution boundaries.
+
 **Prepared:** 15 December 2026 (Africa/Addis_Ababa). **Status:** source-based technical **proposal for later TA/SA/IA/IAM review**, not an institutional review, approved implementation design, executable test plan, operation release or M1 acceptance. The six [Business Owner decisions](planning-decision-log.md) are **APPROVED** as principles/scope. **TI-01 NOT VERIFIED; T1 OPEN; M1 OPEN; M2 NOT AUTHORIZED.** No target is allocated or verified and no operation-specific permission exists.
 
 ## Claim and evidence rules

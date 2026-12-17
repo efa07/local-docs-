@@ -1,5 +1,7 @@
 # Planning and Decision Log
 
+> **Current interpretation.** The [17 December reconciliation](#governance-and-identity-reconciliation--17-december-2026) governs the historic authority fields in this log and records the later conditional BO-M1-05 authorization and its stop outcome. Earlier approvals retain their recorded scope.
+
 ## Approved initialization decisions
 
 The owner authorized the project skeleton, Java 21, Spring Boot 3.3.5, Maven wrapper 3.9.6, MySQL database `employee_finance_service`, port 9195, Hibernate `ddl-auto: none`, AMQP dependency with connection placeholders, health-only public access, and no business functionality or external integrations. The root `AGENTS.md` and existing services remain untouched. No Git operations are authorized.
@@ -556,3 +558,15 @@ The direction resolves any earlier Slice 2 or Slice 3 Gate 0 reading that makes 
 The Business Owner owns scope, material product decisions and final acceptance. ChatGPT provides independent advisory review. Codex inspects and produces evidence and executes only authorized work. Historic specialist and authority labels describe prior records. Outstanding technical, security and operational evidence remains required under the current roles.
 
 **Disposition.** M1 OPEN / BLOCKED. TI-01 MySQL verification NOT VERIFIED. M2 NOT AUTHORIZED. Existing open items and evidence requirements remain. The 81 BO-M1-05 acceptance cases remain NOT RUN. This entry records documentation direction only.
+
+## Governance and identity reconciliation — 17 December 2026
+
+The Business Owner clarified that prior Technical Authority, Security Authority, Infrastructure Authority, external ratification and committee sign-off labels are historical and non-operative as project approval stages. The [current governance model](m1-review-governance-model.md#current-governance--17-december-2026) records the Business Owner as sole human decision-maker, ChatGPT as independent advisory reviewer, and Codex as implementation and evidence producer. Preserve technical and security criteria, operational prerequisites and separately evidenced legal, regulatory or contractual obligations. T1 still requires complete scope and evidence dispositions and a recorded Business Owner decision.
+
+The [identity architecture](technical-requirements.md#standalone-identity-and-security-boundary) distinguishes the isolated synthetic placeholder, independent local M1 JWT validation, and actual M6 ERP identity integration. All three use the stable provider-neutral application identity boundary. Each path supplies evidence only for its own scope.
+
+Efa first authorized preparation of a narrow plan under BO-M1-05-05. A later explicit Business Owner instruction conditionally authorized implementation against the reviewed 16 December plan, blob `8f1f5744399c3cf1744fec38ac049fa239e91963`, subject to its stop rules. The attempt stopped before any implementation edits. The plan’s original “Implementation NOT AUTHORIZED” text records its preparation baseline. The later instruction and stop outcome are recorded separately in the [prerequisite evidence plan](m1-bo-05-prerequisite-architecture-evidence-plan.md#baseline-decisions-and-evidence-labels).
+
+Implementation remains blocked under that conditional authorization. Evidence is still missing for authoritative tenant/issuer enrollment, provider subject compatibility, status and withdrawal, evidence custody, and original-action maker provenance. Supported MySQL and operational verification remain separate gates. The deferral to M6 grants no implementation release or permission to resume the stopped plan. The standalone placeholder needs its own scoped authorization. All 81 BO-M1-05 acceptance cases remain **NOT RUN**.
+
+**T1 OPEN. M1 OPEN / BLOCKED. TI-01 MySQL verification NOT VERIFIED. M2 NOT AUTHORIZED.** Documentation only.

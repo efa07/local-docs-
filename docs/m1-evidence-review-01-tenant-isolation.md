@@ -1,5 +1,7 @@
 # EFS M1 evidence review 01 — authentication and tenant isolation
 
+> **Governance reconciliation, 17 December 2026.** Named authority, institutional sign-off, mandate and external ratification fields below are historical and non-operative as EFS approval stages. The [current governance](m1-review-governance-model.md#current-governance--17-december-2026) applies. Preserve all recorded Business Owner decisions, substantive evidence requirements, operational controls and applicable execution boundaries.
+
 Review date: **15 December 2026**. Role: **Codex, implementation and evidence verifier** under the adopted governance model. This report supplies findings, not self-approval, independent institutional certification, ChatGPT advisory ratification or a Business Owner decision.
 
 ## 1. Executive summary

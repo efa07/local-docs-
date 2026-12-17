@@ -18,6 +18,8 @@
 
 The [Business Owner's roadmap direction](implementation-roadmap.md) separates standalone identity controls (M1–M5) from actual ERP authentication (M6). The future non-production adapter must produce trusted, exact, tenant-scoped actor attribution and preserve the control dependencies in the sequence below. It cannot establish production issuer compatibility, authoritative enrollment or source provenance for historical records. Production prerequisites, the five BO-M1-05 approvals, the reviewed BO-M1-05 implementation-plan revision, and the 81 NOT RUN cases are retained. Define and authorize the placeholder design separately. M1 OPEN / BLOCKED. TI-01 MySQL verification NOT VERIFIED. M2 NOT AUTHORIZED.
 
+**Authorization update, 17 December 2026.** The plan-preparation approval and design recommendations below are historical. Efa later conditionally authorized the exact reviewed BO-M1-05 plan, and the attempt stopped before edits under its stop rules. See the [current implementation status](implementation-plan.md#bo-m1-05-authorization-and-execution-status--17-december-2026). The roadmap grants no new release. All 81 cases remain NOT RUN.
+
 ## Governance and evidence
 
 The current owner instruction defines an internal project: Business Owner decides scope and releases work; ChatGPT is solution architect/reviewer; Codex inspects and produces evidence. External committees are not prerequisites introduced by this document. Earlier authority handoffs remain historical; their technical questions survive, but this task does not require appointments to nonexistent institutions. No prior business approval is rewritten. T1/M1 remain OPEN, TI-01 MySQL NOT VERIFIED, M2 NOT AUTHORIZED.
