@@ -74,6 +74,8 @@ Existing conclusions, including AI-authored assessments, are advisory/source rec
 
 ## 6. Milestone and execution boundaries
 
+T1 scope closure follows the [current T1 criteria](m1-acceptance-scope-decision-matrix.md#9-exact-t1-closure-criteria). It requires consistent classifications, per-criterion evidence requirements and results or open dispositions, accountable responsibilities and recorded Business Owner decisions. M1 acceptance requires actual mandatory evidence. Obsolete approval fields do not supply either decision.
+
 **T1 remains open. M1 remains open. M2 remains unauthorized.** Neither adoption nor a future favorable advisory recommendation closes a milestone automatically. Actual mandatory acceptance evidence and an explicit formal Business Owner milestone decision remain required. Apply any separately evidenced obligations within their scope.
 
 This adoption authorizes documentation only. It does not authorize code/tests/migrations/configuration/grants/infrastructure/database changes, new test execution, privilege changes or M2. Existing planning/approval gates and evidence-integrity controls continue to apply.

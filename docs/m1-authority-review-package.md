@@ -6,6 +6,18 @@ Prepared: 14 December 2026. **For review — no cross-authority ratification gra
 
 ## 1. Review purpose and current status
 
+## How to use this record now
+
+The [17 December governance decision](planning-decision-log.md#governance-and-identity-reconciliation--17-december-2026) controls this historical record. For each open item, keep its identifier, substantive requirement, evidence and actual result, dependencies, accountable role, gate impact and disposition. Record Codex's authorized verification, ChatGPT's advisory recommendation and the Business Owner's decision separately. Preserve any independently applicable obligation with its source and evidence. Scope, execution authorization and acceptance remain distinct. Use the [current T1 criteria](m1-acceptance-scope-decision-matrix.md#9-exact-t1-closure-criteria).
+
+O-01 still requires an internally consistent matrix, per-criterion evidence and recorded Business Owner disposition. O-09 retains the approved audit-feature deferral and its safeguards. O-13 retains the approved five-part M1-19 smoke and needs actual evidence. O-15 still needs authoritative inventory and an applicability decision. O-16 is an M6 prerequisite for protected production access. All O-01–O-22 evidence gaps and original dispositions remain visible. Neither the retirement of historical approval fields nor this clarification supplies a result, an operation release or a new decision.
+
+**T1 OPEN. M1 OPEN / BLOCKED. TI-01 MySQL verification NOT VERIFIED. All 81 BO-M1-05 cases NOT RUN. M2 NOT AUTHORIZED. Placeholder implementation NOT AUTHORIZED.**
+
+### Historical review purpose
+
+**Historical approval record.** Requests, roles, responses, dates and pending fields below preserve the original record. The authority and ratification fields are non-operative approval stages under the [17 December governance decision](planning-decision-log.md#governance-and-identity-reconciliation--17-december-2026). The underlying criteria and evidence requirements remain applicable.
+
 Request Technical Authority (TA), Security Authority (SA) and Infrastructure Authority (IA) review of the M1 acceptance scope, evidence sufficiency, conditional applicability and outstanding findings. Business Owner (BO) approved D-A through D-F on **14 December 2026**, limited to the scope/procedures recorded below.
 
 The readiness assessment concluded **READY WITH EXPLICIT OPEN ITEMS**. Authority review may begin; this is not unconditional ratification, technical acceptance of every criterion, production approval or permission to implement remediation. **T1 and M1 remain open. M2 remains unauthorized.**
@@ -51,6 +63,8 @@ Prior recorded outcomes: Java 21 suite **43 passed**, separate MySQL service sui
 
 ## 3. Decision review register
 
+**Historical approval record.** Requests, roles, responses, dates and pending fields below preserve the original record. The authority and ratification fields are non-operative approval stages under the [17 December governance decision](planning-decision-log.md#governance-and-identity-reconciliation--17-december-2026). The underlying criteria and evidence requirements remain applicable. Use the [current acceptance cross-reference](m1-acceptance-scope-decision-matrix.md#current-use-of-historical-approval-fields--17-december-2026) for D-A–F and M1-19 evidence and applicable Business Owner decisions.
+
 All six have BO approval dated 14 December 2026. TA/SA approvals and overall ratification remain **PENDING** for each. IA review is pending where applicable; D-D specifically requires pending applicability confirmation. Reviewer identities are not established.
 
 | Decision / rows | Approved business scope, without expansion | Required authority review and outstanding evidence | References |
@@ -65,6 +79,8 @@ All six have BO approval dated 14 December 2026. TA/SA approvals and overall rat
 BO approval of these scopes does not approve every proposed technical test, its sufficiency or an exception. Formal reviewers must identify the exact rows and decision aspects covered by their outcome.
 
 ## 4. Technical Authority review brief
+
+**Historical approval record.** Requests, roles, responses, dates and pending fields below preserve the original record. The authority and ratification fields are non-operative approval stages under the [17 December governance decision](planning-decision-log.md#governance-and-identity-reconciliation--17-december-2026). The underlying criteria and evidence requirements remain applicable. Retain these technical verification topics.
 
 TA should review E §4's complete analysis of all 21 mandatory-class rows and provide explicit outcomes for:
 
@@ -82,6 +98,8 @@ Requested TA outcome: identify accepted evidence, unsatisfied criteria, addition
 
 ## 5. Security Authority review brief
 
+**Historical approval record.** Requests, roles, responses, dates and pending fields below preserve the original record. The authority and ratification fields are non-operative approval stages under the [17 December governance decision](planning-decision-log.md#governance-and-identity-reconciliation--17-december-2026). The underlying criteria and evidence requirements remain applicable. Retain these security verification topics.
+
 SA should provide row-specific outcomes on:
 
 - **JWT trust boundary:** signatures/issuer/audience/time/required claims and trusted tenant/actor context; strict role scope and fail-closed trust assertion. Signed test tokens/mocked JWKS prove local validation, not real membership. Review any additional assembled-path evidence and cached-key/membership limitations.
@@ -95,6 +113,8 @@ Requested SA outcome: accept/reject specific control evidence and proposed exclu
 
 ## 6. Infrastructure Authority review brief
 
+**Historical approval record.** Requests, roles, responses, dates and pending fields below preserve the original record. The authority and ratification fields are non-operative approval stages under the [17 December governance decision](planning-decision-log.md#governance-and-identity-reconciliation--17-december-2026). The underlying criteria and evidence requirements remain applicable. Retain actual target inventories, privilege evidence, custody, recovery and operator responsibilities.
+
 IA should provide explicit confirmation or findings on:
 
 - **Deployment inventory:** authoritative supported-installation inventory and populated-V2 applicability. Retained test fixtures are not that inventory. No fresh-only exclusion without IA confirmation and evidence/rationale.
@@ -107,6 +127,8 @@ IA should provide explicit confirmation or findings on:
 Requested IA outcome: confirmed applicability, reviewed local-versus-production boundaries, accountable operational roles and evidence/conditions. Record any NOT APPLICABLE decision with its inventory-backed scenario and authority; never use it to conceal a mandatory blocker.
 
 ## 7. Explicit open-item register
+
+**Historical approval record.** Requests, roles, responses, dates and pending fields below preserve the original record. The authority and ratification fields are non-operative approval stages under the [17 December governance decision](planning-decision-log.md#governance-and-identity-reconciliation--17-december-2026). The underlying criteria and evidence requirements remain applicable. The 22 original items remain traceable to their evidence and gate impact.
 
 Status values below preserve the readiness assessment. Missing evidence means incomplete verification, not a newly executed failing test. Reviewer outcome for every item is **PENDING**. “Resolve” indicates the proposed next disposition; it is not permission to implement or a signed exception.
 
@@ -138,6 +160,8 @@ Status values below preserve the readiness assessment. Missing evidence means in
 This register covers all open findings in E and A's D-F snapshot. Related criteria remain individually identified in A/E; grouping does not omit, lower or waive them. Every mandatory-class row has criterion/reference fields, but a complete ratified per-criterion ledger is still missing. Missing measurement and verification blockers remain unsatisfied.
 
 ## 8. Formal review and sign-off register
+
+**Historical approval record.** Requests, roles, responses, dates and pending fields below preserve the original record. The authority and ratification fields are non-operative approval stages under the [17 December governance decision](planning-decision-log.md#governance-and-identity-reconciliation--17-december-2026). The underlying criteria and evidence requirements remain applicable. Preserve recorded Business Owner decisions. Use the current workflow above for new decisions.
 
 Each reviewer must record the exact decision/row/open-item IDs covered, accepted evidence, remaining conditions and gate impact. Allowed outcomes: **APPROVED / APPROVED WITH CONDITIONS / REJECTED / NOT APPLICABLE**. Pending means no outcome yet; it is not a fifth approval. NOT APPLICABLE requires evidence, applicability trigger and authorized rationale. Conditions must identify owner, required evidence and release/closure restriction; they cannot silently waive a mandatory M1 requirement.
 
@@ -189,6 +213,8 @@ A person holding multiple authority roles must have that mandate explicitly reco
 
 ## 9. Ratification rules and requested review sequence
 
+**Historical approval record.** Requests, roles, responses, dates and pending fields below preserve the original record. The authority and ratification fields are non-operative approval stages under the [17 December governance decision](planning-decision-log.md#governance-and-identity-reconciliation--17-december-2026). The underlying criteria and evidence requirements remain applicable. Apply the [current T1 criteria](m1-acceptance-scope-decision-matrix.md#9-exact-t1-closure-criteria) and the current workflow above.
+
 1. Review the approved BO boundaries and A/E's criterion-level evidence before issuing outcomes. Authority review is not equivalent to ratification.
 2. Record each finding and its affected T1/M1/production gate. Mandatory M1 requirements cannot be silently waived, downgraded or recast as deferred merely because verification is difficult.
 3. Conditional requirements require documented applicability decisions. D-D stays UNRESOLVED until authoritative inventory and explicit IA confirmation exist; clean migration success is not populated-upgrade compatibility.
@@ -202,6 +228,8 @@ A person holding multiple authority roles must have that mandate explicitly reco
 
 
 ## 10. Business Owner MySQL recovery decisions — 15 December 2026
+
+**Historical approval record.** Requests, roles, responses, dates and pending fields below preserve the original record. The authority and ratification fields are non-operative approval stages under the [17 December governance decision](planning-decision-log.md#governance-and-identity-reconciliation--17-december-2026). The underlying criteria and evidence requirements remain applicable. Actual operational evidence and explicit execution releases remain required.
 
 Review reference: **EFS-M1-MYSQL-RECOVERY**. Source: [recovery authorization package](m1-mysql-acceptance-recovery-authorization.md), §§3/5–9, and [planning decision log](planning-decision-log.md), “Business Owner approval of MySQL acceptance recovery decisions D1–D6 — 15 December 2026”. Approver: **Business Owner**; personal identity/signature not supplied. This records actual supplied business decisions only, separately from institutional feedback and T1 ratification. The D4 outcome is the supplied business allocation-in-principle decision, not a completed allocation or an authority approval.
 
@@ -222,6 +250,8 @@ This update changes documentation only. No environment metadata inspection, cont
 
 
 ## 11. Business Owner BO-M1-01–06 decisions — 15 December 2026
+
+**Historical approval record.** Requests, roles, responses, dates and pending fields below preserve the original record. The authority and ratification fields are non-operative approval stages under the [17 December governance decision](planning-decision-log.md#governance-and-identity-reconciliation--17-december-2026). The underlying criteria and evidence requirements remain applicable. Preserve the recorded scope decisions and evidence gaps.
 
 Source: [dated planning decision log](planning-decision-log.md), “Business Owner approval of BO-M1-01 through BO-M1-06 — 15 December 2026”, and [decision package disposition](m1-business-owner-decision-package.md). Approver role: Business Owner; individual name/signature **UNASSIGNED**. Each is **Business Owner APPROVED** for its stated business principle/scope, not an institutional review, exact design, operation release or evidence acceptance. The original O-01–O-22 questions and statuses in §7 and [feedback register](m1-authority-review-feedback-register.md) remain open.
 

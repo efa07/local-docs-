@@ -4,6 +4,18 @@
 
 ## 1. Review reference and purpose
 
+## How to use this record now
+
+The [17 December governance decision](planning-decision-log.md#governance-and-identity-reconciliation--17-december-2026) controls this historical record. For each open item, keep its identifier, substantive requirement, evidence and actual result, dependencies, accountable role, gate impact and disposition. Record Codex's authorized verification, ChatGPT's advisory recommendation and the Business Owner's decision separately. Preserve any independently applicable obligation with its source and evidence. Scope, execution authorization and acceptance remain distinct. Use the [current T1 criteria](m1-acceptance-scope-decision-matrix.md#9-exact-t1-closure-criteria).
+
+O-01 still requires an internally consistent matrix, per-criterion evidence and recorded Business Owner disposition. O-09 retains the approved audit-feature deferral and its safeguards. O-13 retains the approved five-part M1-19 smoke and needs actual evidence. O-15 still needs authoritative inventory and an applicability decision. O-16 is an M6 prerequisite for protected production access. All O-01–O-22 evidence gaps and original dispositions remain visible. Neither the retirement of historical approval fields nor this clarification supplies a result, an operation release or a new decision.
+
+**T1 OPEN. M1 OPEN / BLOCKED. TI-01 MySQL verification NOT VERIFIED. All 81 BO-M1-05 cases NOT RUN. M2 NOT AUTHORIZED. Placeholder implementation NOT AUTHORIZED.**
+
+### Historical review purpose
+
+**Historical approval record.** Requests, roles, responses, dates and pending fields below preserve the original record. The authority and ratification fields are non-operative approval stages under the [17 December governance decision](planning-decision-log.md#governance-and-identity-reconciliation--17-december-2026). The underlying criteria and evidence requirements remain applicable.
+
 Review reference: **EFS-M1-T1**; item identifiers **O-01–O-22** are inherited from the [formal authority review package](m1-authority-review-package.md), §7. This register captures independent authority feedback, conditions, objections, resolution evidence and eventual ratification. It records no newly received institutional authority feedback or approval. The separate Business Owner recovery-scope decisions are recorded in §11; the six Business Owner **APPROVED** business principles/scope BO-M1-01–06 are recorded separately in §12. Neither set closes an O-item.
 
 Authoritative inputs inspected: [review package](m1-authority-review-package.md), [acceptance matrix](m1-acceptance-scope-decision-matrix.md) (D-A–F, classification/evidence/ratification records), [readiness assessment](m1-t1-ratification-readiness-assessment.md), [decision log](planning-decision-log.md) (dated BO D-A–F entries), service `AGENTS.md` and parent `/home/server/fms-saas/AGENTS.md`.
@@ -24,6 +36,8 @@ D-A–F and their recorded approvals are preserved. Subsequent item-specific evi
 
 ## 2. Controlled recording rules
 
+**Historical approval record.** Requests, roles, responses, dates and pending fields below preserve the original record. The authority and ratification fields are non-operative approval stages under the [17 December governance decision](planning-decision-log.md#governance-and-identity-reconciliation--17-december-2026). The underlying criteria and evidence requirements remain applicable. Use the current workflow above for new entries. Keep original response and evidence provenance.
+
 Allowed review outcomes: **APPROVED**, **APPROVED WITH CONDITIONS**, **REJECTED**, **NOT APPLICABLE**, **PENDING**. Use the same vocabulary for each independent item review and authority-wide outcome. Pending means no recorded decision; missing feedback is never approval.
 
 - Each authority records feedback against its own `TA-O-xx`, `SA-O-xx` or `IA-O-xx` reference. A decision by one authority does not populate another authority's outcome. No applicability is inferred from the existence of a row.
@@ -35,6 +49,8 @@ Allowed review outcomes: **APPROVED**, **APPROVED WITH CONDITIONS**, **REJECTED*
 - Refer to sanitized evidence by location, artifact/run identity and specific assertion/result. Do not copy credentials, tokens, private keys, raw backups or sensitive data into this register.
 
 ## 3. Baseline open items — identifiers and descriptions preserved
+
+**Historical approval record.** Requests, roles, responses, dates and pending fields below preserve the original record. The authority and ratification fields are non-operative approval stages under the [17 December governance decision](planning-decision-log.md#governance-and-identity-reconciliation--17-december-2026). The underlying criteria and evidence requirements remain applicable. Read the accountable-authority and reviewer-outcome columns as historical. Keep evidence dependencies, current project responsibilities and gate impacts in the active disposition.
 
 The following seven columns are copied verbatim in substance and text from package §7. “Reviewer outcome” is the original package placeholder, not an aggregate of the independent outcomes below. All source open statuses are retained. A subsequent authorized resolution must be recorded in §§4–8 without silently rewriting this baseline.
 
@@ -64,6 +80,8 @@ The following seven columns are copied verbatim in substance and text from packa
 | O-22 / M1-32 | Preserve domain/API/report/ERP/cash/accounting milestone boundary | A/B authorizations and C exclusions; future approved contracts/rules/scope/test evidence before implementation | BO/TA with SA/IA where applicable | Future milestone; production activation | Deferred; no M2 authorization | PENDING |
 
 ## 4. Technical Authority feedback
+
+**Preserved feedback fields.** This section records the original requests and any historical responses. The named-authority approval fields are non-operative. Carry the evidence and relevant responsibilities forward through the current workflow above.
 
 Authority-wide approval status: **PENDING**. Reviewer identity: **PENDING**. Review date: **PENDING**. Formal feedback/signature reference: **PENDING**.
 
@@ -96,6 +114,8 @@ Each row is independently recordable; no feedback has been entered. Use §3 and 
 
 ## 5. Security Authority feedback
 
+**Preserved feedback fields.** This section records the original requests and any historical responses. The named-authority approval fields are non-operative. Carry the evidence and relevant responsibilities forward through the current workflow above.
+
 Authority-wide approval status: **PENDING**. Reviewer identity: **PENDING**. Review date: **PENDING**. Formal feedback/signature reference: **PENDING**.
 
 Each row is independently recordable. Original requirements/evidence are in §3 and the corresponding authority brief in the review package. Cross-authority feedback is not inherited; an applicability exclusion requires this authority's explicit evidence-backed outcome.
@@ -127,6 +147,8 @@ Each row is independently recordable. Original requirements/evidence are in §3 
 
 ## 6. Infrastructure Authority feedback
 
+**Preserved feedback fields.** This section records the original requests and any historical responses. The named-authority approval fields are non-operative. Carry the evidence and relevant responsibilities forward through the current workflow above.
+
 Authority-wide approval status: **PENDING**. Reviewer identity: **PENDING**. Review date: **PENDING**. Formal feedback/signature reference: **PENDING**.
 
 Each row is independently recordable. Original requirements/evidence are in §3 and the corresponding authority brief in the review package. Cross-authority feedback is not inherited; an applicability exclusion requires this authority's explicit evidence-backed outcome.
@@ -157,6 +179,8 @@ Each row is independently recordable. Original requirements/evidence are in §3 
 | IA-O-22 | O-22 | PENDING | PENDING | PENDING | PENDING | PENDING | PENDING | PENDING | PENDING | PENDING | PENDING |
 
 ## 7. Conditions, outstanding objections and resolution control
+
+**Historical approval record.** Requests, roles, responses, dates and pending fields below preserve the original record. The authority and ratification fields are non-operative approval stages under the [17 December governance decision](planning-decision-log.md#governance-and-identity-reconciliation--17-december-2026). The underlying criteria and evidence requirements remain applicable. Record new conditions against each item in the current workflow, retaining evidence and Business Owner decisions.
 
 No authority conditions or objections have been supplied. Their content and resolution are **PENDING**, not presumed absent or waived. Existing open requirements in §3 remain outstanding. Add one record per actual submitted condition/objection; retain separate records for conflicting authority opinions.
 
@@ -197,6 +221,8 @@ No item is marked resolved. This table is independent of review outcomes: a scop
 
 ## 8. Authority approvals and final cross-authority ratification
 
+**Historical approval record.** Requests, roles, responses, dates and pending fields below preserve the original record. The authority and ratification fields are non-operative approval stages under the [17 December governance decision](planning-decision-log.md#governance-and-identity-reconciliation--17-december-2026). The underlying criteria and evidence requirements remain applicable. The preserved final ratification form is inactive. Use the [current T1 criteria](m1-acceptance-scope-decision-matrix.md#9-exact-t1-closure-criteria) for scope disposition.
+
 ### Independent authority-wide outcomes
 
 Authority-wide outcome is separate from individual item outcomes, conditions and the final ratification record. No outstanding authority approval is populated.
@@ -236,12 +262,16 @@ This register does not automatically close T1 when filled: its explicit formal r
 
 ## 9. Initial verification and project status
 
+**Historical approval record.** Requests, roles, responses, dates and pending fields below preserve the original record. The authority and ratification fields are non-operative approval stages under the [17 December governance decision](planning-decision-log.md#governance-and-identity-reconciliation--17-december-2026). The underlying criteria and evidence requirements remain applicable. The current status is recorded at the top.
+
 All **22** package items O-01–O-22 are represented with their original descriptions, required evidence, accountable authorities, gate impacts and statuses. Each has separate Technical, Security and Infrastructure feedback entries and an unpopulated resolution record. All new outcomes, authority approvals and final ratification remain **PENDING**. No reviewer findings or identities have been fabricated.
 
 D-A through D-F are preserved. **T1 remains open. M1 remains open. M2 remains unauthorized.** Stop after preparation of this register.
 
 
 ## 10. AI-assisted item review and formal project decision tracking
+
+**Historical approval record.** Requests, roles, responses, dates and pending fields below preserve the original record. The authority and ratification fields are non-operative approval stages under the [17 December governance decision](planning-decision-log.md#governance-and-identity-reconciliation--17-december-2026). The underlying criteria and evidence requirements remain applicable. Continue to record the Codex, ChatGPT and Business Owner fields separately. The external-review column is historical. Record any independently applicable obligation separately with its actual source, applicability, owner and evidence.
 
 This section supplements, and does not overwrite, the 22 baseline items, 66 pending authority feedback entries or existing resolution/ratification records. All source descriptions, statuses and evidence obligations remain unchanged. Each AI recommendation is advisory; each Business Owner decision must have explicit human provenance. Allowed formal project outcomes use the existing register vocabulary, but no advisory-to-approval mapping is automatic.
 
@@ -290,6 +320,8 @@ The 14 December 2026 governance-model update recorded no new evidence, AI recomm
 
 ## 11. Business Owner MySQL recovery decisions — 15 December 2026
 
+**Historical approval record.** Requests, roles, responses, dates and pending fields below preserve the original record. The authority and ratification fields are non-operative approval stages under the [17 December governance decision](planning-decision-log.md#governance-and-identity-reconciliation--17-december-2026). The underlying criteria and evidence requirements remain applicable. Actual target identity, custody, preservation, separate-target prerequisites and operation-specific releases remain required.
+
 Review reference: **EFS-M1-MYSQL-RECOVERY**. Source: [recovery authorization package](m1-mysql-acceptance-recovery-authorization.md), §§3/5–9, and [planning decision log](planning-decision-log.md), “Business Owner approval of MySQL acceptance recovery decisions D1–D6 — 15 December 2026”. Approver: **Business Owner**; personal identity/signature not supplied. This records actual supplied business decisions only, separately from institutional feedback and T1 ratification. The D4 outcome is the supplied business allocation-in-principle decision, not a completed allocation or an authority approval.
 
 | Decision | Business Owner status / date | Approved scope (full terms in source) | Infrastructure confirmation | Technical review | Security review |
@@ -309,6 +341,8 @@ This update changes documentation only. No environment metadata inspection, cont
 
 
 ## 12. Business Owner BO-M1-01–06 approvals — 15 December 2026
+
+**Historical approval record.** Requests, roles, responses, dates and pending fields below preserve the original record. The authority and ratification fields are non-operative approval stages under the [17 December governance decision](planning-decision-log.md#governance-and-identity-reconciliation--17-december-2026). The underlying criteria and evidence requirements remain applicable. The dated Business Owner scope decisions remain in force.
 
 Authoritative decision: [planning decision log, BO-M1-01–06 entry](planning-decision-log.md); detailed alternatives and dated disposition: [Business Owner decision package](m1-business-owner-decision-package.md). Approver is the **Business Owner** role, individual name/signature **UNASSIGNED**. The rows below record **Business Owner APPROVED** principles/scope only. They do **not** fill the 66 pending institutional feedback rows, the 22 O-item resolution rows, AI review cells or ratification fields above; those remain PENDING/OPEN.
 

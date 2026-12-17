@@ -309,6 +309,8 @@ Efa explicitly approved all five recommendations in the current task. The identi
 
 ## Decision summary and sequence
 
+**Current reading.** The recommendations below remain design and evidence work. The [current BO-M1-05 implementation status](implementation-plan.md#bo-m1-05-authorization-and-execution-status--17-december-2026) records the later conditional authorization and stop before edits. The [17 December governance decision](planning-decision-log.md#governance-and-identity-reconciliation--17-december-2026) governs acceptance. Keep the finite terminal-inspection and custody decision, durable quarantine and audit verification, and original-maker evidence open. The standalone placeholder remains NOT AUTHORIZED.
+
 The recommended directions are shared metadata serialization with a unique atomic transition ledger; bounded target-linked audit views with a finite offline custody boundary; exact scalar-valid identity admission/persistence with schema-derived capacity and exact SQL equality. None is implemented or verified.
 
 Efa has approved BO-M1-05-01 through BO-M1-05-05. Remaining decisions include the offline terminal custody scope, any future compatibility or issuer change, and implementation authorization after ChatGPT’s independent review of the focused plan.

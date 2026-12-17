@@ -193,6 +193,8 @@ The runtime requires database-scoped LOCK TABLES for existing immutable policy F
 
 ## Business Owner D-A audit query/export scope decision — 14 December 2026
 
+**Interpretation from 17 December.** The dated scope or policy approval remains in force. The authority and ratification fields below are preserved as historical and non-operative. See the [controlling reconciliation](#governance-and-identity-reconciliation--17-december-2026) and the [current evidence cross-reference](m1-acceptance-scope-decision-matrix.md#current-use-of-historical-approval-fields--17-december-2026).
+
 Authority: explicit Business Owner decision supplied in the current conversation. Individual reviewer name not provided. **Business Owner decision: APPROVED.**
 
 The Business Owner approves the proposed D-A business scope:
@@ -207,6 +209,8 @@ The Business Owner approves the proposed D-A business scope:
 
 
 ## Business Owner D-B live trusted tenant-membership issuance and gateway verification — 14 December 2026
+
+**Interpretation from 17 December.** The dated scope or policy approval remains in force. The authority and ratification fields below are preserved as historical and non-operative. See the [controlling reconciliation](#governance-and-identity-reconciliation--17-december-2026) and the [current evidence cross-reference](m1-acceptance-scope-decision-matrix.md#current-use-of-historical-approval-fields--17-december-2026).
 
 **Business Owner: APPROVED — 14 December 2026.** Authority: explicit Business Owner decision supplied in the current conversation; individual reviewer name not provided.
 
@@ -236,6 +240,8 @@ The approved D-B scope is:
 
 
 ## Business Owner D-C capacity measurement and recovery expectations — 14 December 2026
+
+**Interpretation from 17 December.** The dated scope or policy approval remains in force. The authority and ratification fields below are preserved as historical and non-operative. See the [controlling reconciliation](#governance-and-identity-reconciliation--17-december-2026) and the [current evidence cross-reference](m1-acceptance-scope-decision-matrix.md#current-use-of-historical-approval-fields--17-december-2026).
 
 **Business Owner: APPROVED — 14 December 2026.** Authority: explicit Business Owner decision supplied in the current conversation; individual reviewer name not provided.
 
@@ -273,6 +279,8 @@ These values must come from authorized business and infrastructure decisions, no
 
 ## Business Owner D-D populated V2-to-V3 upgrade applicability — 14 December 2026
 
+**Interpretation from 17 December.** The dated scope or policy approval remains in force. The authority and ratification fields below are preserved as historical and non-operative. See the [controlling reconciliation](#governance-and-identity-reconciliation--17-december-2026) and the [current evidence cross-reference](m1-acceptance-scope-decision-matrix.md#current-use-of-historical-approval-fields--17-december-2026).
+
 **Business Owner: APPROVED — 14 December 2026.** Authority: explicit Business Owner decision supplied in the current conversation; individual reviewer name not provided.
 
 The approved scope is:
@@ -303,6 +311,8 @@ Until the deployment inventory and Infrastructure Authority confirmation exist, 
 
 
 ## Business Owner D-E runtime database LOCK TABLES privilege — 14 December 2026
+
+**Interpretation from 17 December.** The dated scope or policy approval remains in force. The authority and ratification fields below are preserved as historical and non-operative. See the [controlling reconciliation](#governance-and-identity-reconciliation--17-december-2026) and the [current evidence cross-reference](m1-acceptance-scope-decision-matrix.md#current-use-of-historical-approval-fields--17-december-2026).
 
 **Business Owner: APPROVED — 14 December 2026.** Authority: explicit Business Owner decision supplied in the current conversation; individual reviewer name not provided.
 
@@ -340,6 +350,8 @@ The actual runtime privilege requirement remains **UNRESOLVED** pending the pres
 
 
 ## Business Owner D-F final M1 acceptance scope and evidence reconciliation — 14 December 2026
+
+**Interpretation from 17 December.** The dated scope or policy approval remains in force. The authority and ratification fields below are preserved as historical and non-operative. See the [controlling reconciliation](#governance-and-identity-reconciliation--17-december-2026) and the [current evidence cross-reference](m1-acceptance-scope-decision-matrix.md#current-use-of-historical-approval-fields--17-december-2026).
 
 **Business Owner: APPROVED — 14 December 2026.** Authority: explicit Business Owner decision supplied in the current conversation; individual reviewer name not provided.
 
@@ -384,6 +396,8 @@ Do not invent reviewer names or approvals.
 
 ### Cross-authority ratification
 
+**Historical approval language.** The [17 December reconciliation](#governance-and-identity-reconciliation--17-december-2026) supersedes obsolete sign-off stages and retains the substantive evidence requirements, recovery safeguards and explicit operation releases.
+
 Before T1 can close:
 
 - Business Owner approval must be recorded.
@@ -412,6 +426,8 @@ This approval establishes classification, evidence, accountability and ratificat
 
 
 ## Adoption of AI-assisted M1 review governance — 14 December 2026
+
+**Historical approval language.** The [17 December reconciliation](#governance-and-identity-reconciliation--17-december-2026) supersedes obsolete sign-off stages and retains the substantive evidence requirements, recovery safeguards and explicit operation releases.
 
 Authority: explicit Business Owner instruction in the current conversation. **Governance model: ADOPTED.** Individual owner name not provided. Full adopted responsibilities, workflow and limitations are recorded in `docs/m1-review-governance-model.md`.
 
@@ -492,6 +508,8 @@ Actual named reviewers and their institutional approvals remain **PENDING**. AI-
 
 ### Outstanding authority reviews and execution boundaries
 
+**Historical approval language.** The [17 December reconciliation](#governance-and-identity-reconciliation--17-december-2026) supersedes obsolete sign-off stages and retains the substantive evidence requirements, recovery safeguards and explicit operation releases.
+
 **Infrastructure confirmation: PENDING. Technical review: PENDING. Security review: PENDING. Authoritative allowlist custodian: UNRESOLVED. Separate disposable target allocation and verification: PENDING. Operation-specific connection/write approvals: PENDING; execution releases: NOT RELEASED.** Actual named reviewers, mandates and institutional approvals remain pending; AI-assisted advice/evidence verification is not a substitute.
 
 No permission to inspect environment metadata, connect (including automatic healthchecks), provision, initialize, migrate, restore, change grants/credentials, or execute tests is inferred. No writes to the original environment are authorized. Original-container/volume recovery requires a separate future decision. Separate-target operations require applicable Infrastructure, Technical and Security evidence/reviews plus distinct operation-specific approvals before execution.
@@ -531,6 +549,8 @@ The corrected M1-19 acceptance scope is **(1)** assembled normal-profile startup
 
 ### Shared approval boundary and outstanding evidence
 
+**Historical approval language.** The [17 December reconciliation](#governance-and-identity-reconciliation--17-december-2026) supersedes obsolete sign-off stages and retains the substantive evidence requirements, recovery safeguards and explicit operation releases.
+
 TA, SA, IA and IAM reviews remain **PENDING where applicable**; named reviewers, operator and custodians remain **UNASSIGNED**. **Implementation authorization: NONE.** Infrastructure/connection/healthcheck/schema/migration/write/fault operation-specific authorizations: **PENDING / NOT RELEASED**. A separate writable MySQL target is **NOT ALLOCATED OR VERIFIED**. Original allowlist provenance/custody **UNRESOLVED**. All 22 O-01–O-22 items remain open, all 33 IA/TA/SA requests retain pending evidence/status, and all 21 acceptance-criteria entries retain their technical/verification questions. D1/D2/D3/D5/D6 remain Business Owner **APPROVED**; D4 remains **APPROVED IN PRINCIPLE**. Original container/volume and retained evidence preservation restrictions remain. BO approval does not release implementation/database operations, satisfy institutional review, close findings on evidence alone, ratify T1/M1 or authorize M2. **TI-01 MySQL NOT VERIFIED; T1 OPEN; M1 OPEN; M2 NOT AUTHORIZED.**
 
 Documentation-only recording. No source, test, migration, configuration, database, container, infrastructure, credential, grant, retained evidence or Git operation occurred.
@@ -560,6 +580,16 @@ The Business Owner owns scope, material product decisions and final acceptance. 
 **Disposition.** M1 OPEN / BLOCKED. TI-01 MySQL verification NOT VERIFIED. M2 NOT AUTHORIZED. Existing open items and evidence requirements remain. The 81 BO-M1-05 acceptance cases remain NOT RUN. This entry records documentation direction only.
 
 ## Governance and identity reconciliation — 17 December 2026
+
+This entry controls the reading of earlier decisions, including D-A–F, recovery D1–D6 and the dated adoption records. Apply the [current T1 closure criteria](m1-acceptance-scope-decision-matrix.md#9-exact-t1-closure-criteria).
+
+| Record | What it establishes |
+| --- | --- |
+| Business Owner scope or policy decision | The approved requirement, boundary or policy, with conditions, date and reference. Preserve earlier approved scope. |
+| Implementation and verification evidence | Codex records the actual artifact, method, environment, outcomes, limits and defects. Approval and favorable advice supply no executed result. |
+| Independent advisory review | ChatGPT records its recommendation, rationale, conditions and relevant prior-design dependency. Advisory review provides no institutional certification. |
+| Business Owner execution authorization | Record explicit implementation or operational permission for the stated activity and target, with prerequisites and stop conditions. Scope approval and acceptance remain separate. |
+| Independently applicable obligation | Record the actual legal, regulatory, contractual or operational source, why it applies and what evidence or action it requires. Legacy approval placeholders establish no such obligation. |
 
 The Business Owner clarified that prior Technical Authority, Security Authority, Infrastructure Authority, external ratification and committee sign-off labels are historical and non-operative as project approval stages. The [current governance model](m1-review-governance-model.md#current-governance--17-december-2026) records the Business Owner as sole human decision-maker, ChatGPT as independent advisory reviewer, and Codex as implementation and evidence producer. Preserve technical and security criteria, operational prerequisites and separately evidenced legal, regulatory or contractual obligations. T1 still requires complete scope and evidence dispositions and a recorded Business Owner decision.
 

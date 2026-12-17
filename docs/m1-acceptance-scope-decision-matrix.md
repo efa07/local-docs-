@@ -10,6 +10,18 @@ Existing rows, evidence gaps, conditions and recorded dispositions apply. The sc
 
 ## Current use of historical approval fields — 17 December 2026
 
+Use the following cross-reference when reading the historical reviewer columns and pending approval fields in §§3–8, the retained T1 text in §9, §10 and the M1-19 addendum. The [17 December governance decision](planning-decision-log.md#governance-and-identity-reconciliation--17-december-2026) controls. Any underlying evidence or scope issue remains open until its applicable criterion and disposition are recorded. See the [closure assessment](m1-final-closure-assessment.md#current-closure-workflow--17-december-2026) for the M1 execution and acceptance boundary.
+
+| Controlling decision | Criteria | Current evidence or disposition still needed |
+| --- | --- | --- |
+| D-A | M1-10–12 | Keep bounded, tenant-scoped, role-authorized history and successful-read audit evidence, including target traceability and failure behavior. The Owner-approved deferral of advanced filtering, pagination and export stands. |
+| D-B | M1-07/24; P8 | Verify independent local JWT validation, tenant and actor context, scoped roles and applicable assembled-path cases. Real issuer, membership, role, key and gateway tests belong to M6 before protected production access. Record any unresolved extra local-path scope for the Business Owner. |
+| D-C | M1-21/22/27 | Preserve functional backup/restore and restored-read evidence. Supply the mandatory measured M1 workload, method, environment, results and limitations. Production workload, retention, recovery targets and responsibilities require separate applicable decisions and evidence. |
+| D-D | M1-23/31 | Obtain authoritative deployment inventory and an evidence-backed applicability determination for the Business Owner to record. Applicability remains UNRESOLVED. If populated V2 upgrades are supported, verify preservation, failure and recovery. A fresh-deployment exclusion needs recorded evidence and rationale. |
+| D-E | M1-06 | Verify actual SQL, locking need, restricted-grant successes and denials, separate migration/runtime accounts and narrower alternatives. The runtime requirement stays UNRESOLVED. Grant expansion requires separate explicit authorization. |
+| D-F | M1-00 and all applicable rows | Complete classifications, exact criteria, methods, evidence, results, limitations and accountable dispositions. Record the applicable Business Owner decisions. Mandatory M1 acceptance still requires executed evidence. |
+| BO-M1-06 | M1-19; O-05 separate | Keep the five approved smoke checks and obtain actual authorized normal-profile results on a verified separate MySQL target. The additional positive business route is outside the smoke criterion. The separate O-05 question still requires its own disposition. |
+
 The matrix below preserves the original proposals, references and Business Owner scope decisions. Under the [current governance](m1-review-governance-model.md#current-governance--17-december-2026), authority/mandate appointments, external ratification and institutional sign-off fields are historical and non-operative. For T1, keep the requirement classification, measurable outcomes, accountable evidence and open-item dispositions, followed by an explicit Business Owner decision. For M1, retain actual evidence for every applicable mandatory criterion. Technical and security review, authoritative target inventory and applicability, preservation, execution authorization, and operational requirements remain where applicable. The Business Owner decides acceptance after evidence from Codex and independent advice from ChatGPT. The [three identity paths](technical-requirements.md#standalone-identity-and-security-boundary) define what counts as evidence for each path.
 
 ## 1. Purpose and scope
@@ -62,6 +74,8 @@ No gate is declared passed wholesale. Rows below retain missing evidence even wh
 
 ## 4. Detailed acceptance matrix
 
+**Historical record.** Approval, mandate and ratification language in this section preserves the original record. Those fields are non-operative under the [17 December governance decision](planning-decision-log.md#governance-and-identity-reconciliation--17-december-2026). Technical criteria and evidence gaps retain their recorded scope. Use the current D-A–F and M1-19 cross-reference for cited rows. All other rows retain their individual criteria, evidence, applicability and open disposition.
+
 Reviewer roles: **BO** business owner; **TA** technical authority; **SA** security authority; **IA** infrastructure authority (including DBA/storage/release responsibilities). These are placeholders; no person or delegated approval authority is inferred.
 
 ### Foundation and application acceptance
@@ -109,9 +123,13 @@ Reviewer roles: **BO** business owner; **TA** technical authority; **SA** securi
 
 ## 5. Explicit ambiguity decision records
 
+**Historical record.** Approval, mandate and ratification language in this section preserves the original record. Those fields are non-operative under the [17 December governance decision](planning-decision-log.md#governance-and-identity-reconciliation--17-december-2026). Technical criteria and evidence gaps retain their recorded scope. Owner scope approvals retain their original date and substance.
+
 D-A has **Business Owner approval only**, recorded on 14 December 2026; Technical Authority and Security Authority approval and overall ratification remain **PENDING**. D-B also has **Business Owner approval only**, recorded on 14 December 2026; Technical Authority and Security Authority approval and overall ratification remain **PENDING**. D-C also has **Business Owner approval only**, dated 14 December 2026; Technical Authority and Security Authority approval and overall ratification remain **PENDING**. D-D also has **Business Owner approval only**, dated 14 December 2026; Technical Authority, Security Authority, Infrastructure Authority applicability confirmation and overall ratification remain **PENDING**. Applicability remains **UNRESOLVED**. D-E has **Business Owner approval only**, dated 14 December 2026; Technical Authority, Security Authority and overall ratification remain **PENDING**. D-F has **Business Owner approval only**, dated 14 December 2026; Technical Authority, Security Authority, Infrastructure Authority where applicable and overall ratification remain **PENDING**. These partial approvals do not ratify any other decision.
 
 ### D-A — Audit query and export
+
+**Current reading.** The dated approval text below is preserved. Its named-authority stages are historical under the [17 December governance decision](planning-decision-log.md#governance-and-identity-reconciliation--17-december-2026). Keep bounded, tenant-scoped, role-authorized history and successful-read audit evidence, including target traceability and failure behavior. The Owner-approved deferral of advanced filtering, pagination and export stands.
 
 Sources: S2:G1; S4 audit contract; S6:D12b/D13; S14. Actual implementation records events and reads bounded resource history with `EFS_AUDIT_READ`, returning safe stored fields and appending a read event. It has no time/correlation query interface, continuation cursor or export operation. A row limit is not complete pagination.
 
@@ -134,6 +152,8 @@ Proposed technical acceptance evidence remains subject to TA/SA review: authoriz
 Accountable: BO for capability boundary; TA for retrieval completeness; SA for access/redaction/auditability. Rationale: preserve mandatory audit-history access and its traceability while deferring advanced retrieval and export capabilities. Authoritative record: `docs/planning-decision-log.md`, “Business Owner D-A audit query/export scope decision — 14 December 2026”. TA/SA reviewer identities and approval dates: **not provided**.
 
 ### D-B — Local JWT validation versus live issuance
+
+**Current reading.** The dated approval text below is preserved. Its named-authority stages are historical under the [17 December governance decision](planning-decision-log.md#governance-and-identity-reconciliation--17-december-2026). Verify independent local JWT validation, tenant and actor context, scoped roles and applicable assembled-path cases. Real issuer, membership, role, key and gateway tests belong to M6 before protected production access. Record any unresolved extra local-path scope for the Business Owner.
 
 Sources: S2:G0; S3 active-tenant authorization; S8. Gate 0 asks for deployable trusted tokens, whereas Slice 2 records live issuance as an external deployment prerequisite. Repository settings reference Keycloak and a realm convention, but no verified actual issuer deployment, membership authorization component or gateway contract is supplied.
 
@@ -168,6 +188,8 @@ This Business Owner decision separates M1-07 foundation validation from M1-24 pr
 Accountable: SA with IAM/gateway/IA participation for production verification; TA for foundation validation evidence; BO for the milestone boundary. Rationale: require independent fail-closed validation in M1 while keeping real issuance, membership, tenant-role, key-trust and gateway verification mandatory before protected production access. Authoritative record: `docs/planning-decision-log.md`, “Business Owner D-B live trusted tenant-membership issuance and gateway verification — 14 December 2026”. TA/SA reviewer identities and approval dates: **not provided**.
 
 ### D-C — Capacity and recovery
+
+**Current reading.** The dated approval text below is preserved. Its named-authority stages are historical under the [17 December governance decision](planning-decision-log.md#governance-and-identity-reconciliation--17-december-2026). Preserve functional backup/restore and restored-read evidence. Supply the mandatory measured M1 workload, method, environment, results and limitations. Production workload, retention, recovery targets and responsibilities require separate applicable decisions and evidence.
 
 Sources: S2:G0/G3/65; S3 evidence; S6 §11/D12c; S9/S11/S13. Existing evidence is a tiny PNG round-trip, corruption/missing-content denial and an actual local dump/restore with normalized DDL, exact column metadata and restored service reads. Technical defaults/ceilings (1 MiB default, configured cap up to 16 MiB, image dimension cap) are implementation limits, not approved business capacity/performance targets. E2 fixture uses a 1 MiB service limit; it does not exercise maximum database volume. No numerical RPO/RTO, business upload allowance, retention, capacity target or SLA is established.
 
@@ -210,6 +232,8 @@ Accountable: IA for workload/environment measurements, recovery capability and c
 
 ### D-D — Populated V2 upgrade applicability
 
+**Current reading.** The dated approval text below is preserved. Its named-authority stages are historical under the [17 December governance decision](planning-decision-log.md#governance-and-identity-reconciliation--17-december-2026). Obtain authoritative deployment inventory and an evidence-backed applicability determination for the Business Owner to record. Applicability remains UNRESOLVED. If populated V2 upgrades are supported, verify preservation, failure and recovery. A fresh-deployment exclusion needs recorded evidence and rationale.
+
 Sources: S5 remediation; S7 populated preflight; S12 V3; E1. V3 implementation and populated-schema safety guidance exist. No separate explicit approval establishing populated-V2 testing as an unconditional M1 exit criterion was found. The managed fixture starts with V1 and a sentinel; V2 control tables are empty when V3 runs. This is not a populated upgrade test.
 
 **Business Owner: APPROVED — 14 December 2026.** Authority: explicit Business Owner decision supplied in the current conversation; individual reviewer name not provided.
@@ -245,6 +269,8 @@ When applicable, proposed technical evidence includes an approved isolated V2 fi
 Accountable: IA/DBA owns authoritative deployment inventory, applicability confirmation and recovery; TA owns test completeness; SA reviews tenant/case/FK safety; BO approves the conditional business scope. Rationale: protect supported existing installations without inferring compatibility from clean migrations or excluding scenarios without authoritative evidence. Authoritative record: `docs/planning-decision-log.md`, “Business Owner D-D populated V2-to-V3 upgrade applicability — 14 December 2026”. Reviewer identities and outstanding approval/confirmation dates: **not provided**. D-A, D-B, D-C and all other decisions are unchanged.
 
 ### D-E — Runtime database LOCK TABLES privilege
+
+**Current reading.** The dated approval text below is preserved. Its named-authority stages are historical under the [17 December governance decision](planning-decision-log.md#governance-and-identity-reconciliation--17-december-2026). Verify actual SQL, locking need, restricted-grant successes and denials, separate migration/runtime accounts and narrower alternatives. The runtime requirement stays UNRESOLVED. Grant expansion requires separate explicit authorization.
 
 Sources: S2:G0/G1/G2; S5/S9 local acceptance; S11 runtime grants; M1-06. **Business Owner: APPROVED — 14 December 2026.** Authority: explicit Business Owner decision supplied in the current conversation; individual reviewer name not provided.
 
@@ -285,6 +311,8 @@ No privileges were granted or revoked, and no new SQL, test or environment opera
 Accountable: TA establishes runtime dependencies, SQL behavior, test/script role separation and narrower alternatives; SA reviews privilege implications and any proposed expansion; IA/DBA supplies grant and deployment evidence; BO owns the approved least-privilege business scope. Authoritative record: `docs/planning-decision-log.md`, “Business Owner D-E runtime database LOCK TABLES privilege — 14 December 2026”. Outstanding reviewer identities and approval dates: **not provided**.
 
 ### D-F — Final M1 acceptance scope and evidence reconciliation
+
+**Current reading.** The dated approval text below is preserved. Its named-authority stages are historical under the [17 December governance decision](planning-decision-log.md#governance-and-identity-reconciliation--17-december-2026). Complete classifications, exact criteria, methods, evidence, results, limitations and accountable dispositions. Record the applicable Business Owner decisions. Mandatory M1 acceptance still requires executed evidence.
 
 Sources: S1; S2:G0–G4/65; S6 acceptance governance; S9/S10; all matrix rows M1-00–32. **Business Owner: APPROVED — 14 December 2026.** Authority: explicit Business Owner decision supplied in the current conversation; individual reviewer name not provided.
 
@@ -329,6 +357,8 @@ Do not invent reviewer names or approvals.
 
 #### Cross-authority ratification
 
+**Historical record.** Approval, mandate and ratification language in this section preserves the original record. Those fields are non-operative under the [17 December governance decision](planning-decision-log.md#governance-and-identity-reconciliation--17-december-2026). Technical criteria and evidence gaps retain their recorded scope. The current T1 criteria are in §9.
+
 Before T1 can close:
 
 - Business Owner approval must be recorded.
@@ -359,6 +389,8 @@ Accountable: BO owns the business scope approval; TA owns technical traceability
 
 ## 6. Proposed exclusions, deferrals and reconciliation notes
 
+**Historical record.** Approval, mandate and ratification language in this section preserves the original record. Those fields are non-operative under the [17 December governance decision](planning-decision-log.md#governance-and-identity-reconciliation--17-december-2026). Technical criteria and evidence gaps retain their recorded scope. The 16–17 December scope notes govern identity sequencing. The measured M1 baseline remains mandatory.
+
 M1-24–31 production-specific elements are proposed separate gates because the authorized shared foundation is standalone and deny-by-default, not because integration is inconvenient. Keep local authentication, grant safety, failure atomicity, tenant isolation and functional recovery mandatory. D-C now has Business Owner approval requiring a measured M1 capacity baseline; the measurement gap remains open and TA/SA ratification pending. Populated upgrades are conditional on an expressly reviewed scenario; no assumption that production is empty is allowed.
 
 M1-12 export and M1-30/32 financial workflows/integrations are proposed future scope because final permissions, policies/contracts and implementation authorizations are absent. Their approval requires owner action; a deferral is never labelled Passed. No malware scan, legal archival, production monitoring or external payment reversal is claimed operational.
@@ -367,11 +399,15 @@ M1-12 export and M1-30/32 financial workflows/integrations are proposed future s
 
 ## 7. Required evidence and review procedure
 
+**Historical record.** Approval, mandate and ratification language in this section preserves the original record. Those fields are non-operative under the [17 December governance decision](planning-decision-log.md#governance-and-identity-reconciliation--17-december-2026). Technical criteria and evidence gaps retain their recorded scope. Record evidence custody as an operational responsibility and use the internal decision workflow.
+
 For each approved M row, retain its exact source, authorization/disposition, test inputs and expected outcomes, code/migration fingerprints, actual runtime/engine identity, command/run identity and sanitized result. Link each criterion to specific assertions, not just a green suite total. Use E1–E3 only for their demonstrated scope; archive sanitized copies under an appointed custodian. Do not expose credentials/raw backups. No technical tests need to run merely to approve T1's scope; execution belongs to separately authorized closure tasks.
 
 Existing evidence can satisfy already-tested criteria after reviewer acceptance. Missing evidence expressly listed in M1-04/07–11/13–20/22–23 remains open until executed or explicitly reclassified with authority and rationale. Proposed new tests or features are not authorized by inclusion in this matrix. After any future approved technical change, run relevant MySQL checks and the required final Java 21 wrapper suite; never weaken assertions or edit applied migrations.
 
 ## 8. Approval and decision register
+
+**Historical record.** Approval, mandate and ratification language in this section preserves the original record. Those fields are non-operative under the [17 December governance decision](planning-decision-log.md#governance-and-identity-reconciliation--17-december-2026). Technical criteria and evidence gaps retain their recorded scope. The open items and the Business Owner approvals remain tracked individually.
 
 D-A through D-F Business Owner approvals are recorded on 14 December 2026 from the explicit decision supplied in this conversation; the individual reviewer name is not provided. No other approval, reviewer identity or signature is established. Fill remaining fields only from explicit recorded decisions; document date is not an approval date. A reviewer holding multiple roles must have that authority recorded, not assumed.
 
@@ -392,6 +428,8 @@ D-A through D-F Business Owner approvals are recorded on 14 December 2026 from t
 | D-F | All remaining matrix rows, evidence custody and milestone boundary | Business Owner: APPROVED; TA: PENDING; SA: PENDING; IA: PENDING where applicable; overall ratification: PENDING | Explicit classification, per-requirement criteria/method/results/evidence/limitations, accountable unresolved-item dispositions and formal cross-authority ratification required; mandatory M1 requirements must actually pass; no closure or M2 authorization | Business Owner role, individual name not provided; 14 December 2026; explicit conversation decision recorded in dated D-F planning log entry |
 
 ### D-F evidence-completeness and unresolved-item snapshot
+
+**Historical record.** Approval, mandate and ratification language in this section preserves the original record. Those fields are non-operative under the [17 December governance decision](planning-decision-log.md#governance-and-identity-reconciliation--17-december-2026). Technical criteria and evidence gaps retain their recorded scope. For each row retain the evidence gap, dependencies and gate impact. Record the actual responsible role and Business Owner disposition under §9.
 
 Every mandatory-class row has an identifiable criterion and an evidence/source reference in §4 (including references explicitly describing missing evidence). **This is not a complete per-criterion acceptance record.** Expected failure cases, exact verification methods, actual pass/fail status, limitations and defect dispositions are not uniformly itemized/ratified for every mandatory criterion. The matrix must be reconciled to that level before closure under D-F; missing evidence is incomplete, not a failed test or a pass. No new execution is claimed.
 
@@ -426,6 +464,19 @@ No mandatory blocker is removed by this snapshot. In particular, measured capaci
 
 ## 9. Exact T1 closure criteria
 
+**Current criteria.** T1 remains **OPEN** under the [17 December governance decision](planning-decision-log.md#governance-and-identity-reconciliation--17-december-2026) until all of the following are recorded for an internally consistent scope:
+
+1. Classify every requirement as mandatory, conditional, a production prerequisite, deferred or unresolved. Record conditional triggers and evidence-backed applicability. Give exclusions and deferrals explicit rationale and provenance.
+2. For each mandatory requirement, record the exact criterion, expected positive and negative cases, method, artifact and environment, evidence reference, actual result or explicit pending execution status, limitations and defects. Preserve the bounds of earlier results.
+3. Give every unresolved item its dependencies, accountable responsibilities, gate impact, and explicit disposition. Record missing evidence and its owner. An authorized disposition of an open item does not establish a passed test or waive a mandatory M1 requirement.
+4. Link the reconciled matrix to Codex's evidence, ChatGPT's advisory assessment, and the Business Owner's applicable scope and acceptance decisions. Track execution authorizations and evidenced external obligations separately.
+
+T1 scope disposition does not complete M1. M1 stays **OPEN / BLOCKED** until the applicable mandatory technical and operational evidence is satisfied and the Business Owner records acceptance. **TI-01 MySQL verification NOT VERIFIED. All 81 BO-M1-05 cases NOT RUN. M2 NOT AUTHORIZED. Placeholder implementation NOT AUTHORIZED.**
+
+### Historical T1 closure wording
+
+**Historical record.** Approval, mandate and ratification language in this section preserves the original record. Those fields are non-operative under the [17 December governance decision](planning-decision-log.md#governance-and-identity-reconciliation--17-december-2026). Technical criteria and evidence gaps retain their recorded scope.
+
 Under Business Owner-approved D-F, T1 closes only after the required authorities formally ratify the reconciled matrix within their responsibilities (Infrastructure Authority where applicable), and:
 
 1. Every row has a final approved classification, acceptance criterion and accountable reviewer; no U is silently treated as excluded. Any unresolved matter retained must have an explicit blocking/deferred disposition, trigger and responsible authority.
@@ -438,6 +489,8 @@ Under Business Owner-approved D-F, T1 closes only after the required authorities
 
 ## 10. Questions requiring human decisions
 
+**Historical record.** Approval, mandate and ratification language in this section preserves the original record. Those fields are non-operative under the [17 December governance decision](planning-decision-log.md#governance-and-identity-reconciliation--17-december-2026). Technical criteria and evidence gaps retain their recorded scope. Use the current D-A–F cross-reference at the top for evidence and actual decisions still needed.
+
 - TA/SA: Review and ratify D-A’s approved business boundary and its technical/security acceptance criteria; Business Owner scope approval does not supply your approvals.
 - TA/SA: Ratify D-B’s Business Owner-approved M1/production boundary and review validation evidence; determine any additional assembled signed-request-to-MySQL acceptance criteria without claiming real identity-chain verification.
 - TA/SA/IA: Ratify D-C’s Business Owner-approved scope and define the explicitly described technical workload, environment and measurement method; establish the missing capacity baseline without assuming production targets. BO/IA must approve production workload/growth, thresholds, RPO/RTO, retention and DR responsibilities before deployment.
@@ -449,5 +502,7 @@ Stop after this proposal. No closure actions have been implemented. **T1 remains
 
 
 ## Dated M1-19 scope disposition — 15 December 2026
+
+**Historical record.** Approval, mandate and ratification language in this section preserves the original record. Those fields are non-operative under the [17 December governance decision](planning-decision-log.md#governance-and-identity-reconciliation--17-december-2026). Technical criteria and evidence gaps retain their recorded scope. The recorded five-part scope is approved. Separate-target allocation, operation releases and actual smoke evidence still remain pending or NOT RUN as recorded.
 
 Business Owner **BO-M1-06 APPROVED** the corrected five-part M1-19 scope: assembled normal-profile startup against an explicitly authorized and verified separate MySQL target; public `/actuator/health`; unauthenticated protected-route denial; no Hibernate schema DDL; and no RabbitMQ/external ERP dependency for startup or health. A positive HTTP-to-MySQL business route is **excluded** from M1-19. [O-05](m1-authority-review-feedback-register.md)/[TA-07](m1-authority-action-package.md) retain the separate additional-positive-path question, which needs its own rationale and Business Owner decision. The [formal dated decision](planning-decision-log.md) and [decision package](m1-business-owner-decision-package.md) control; the earlier proposal wording above is historical. BO-M1-01–05 principles are recorded in those sources without altering D-A–D-F. TA/SA/IA ratification, separate-target allocation and operation-specific connection/startup/healthcheck releases remain **PENDING**; actual M1-19 result **NOT RUN**. **TI-01 NOT VERIFIED; T1 OPEN; M1 OPEN; M2 NOT AUTHORIZED.** This addendum is documentary only; no test, database, container, infrastructure, credential, retained-evidence or Git operation occurred.
