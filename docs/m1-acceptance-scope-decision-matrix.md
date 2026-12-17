@@ -2,6 +2,12 @@
 
 **Status:** Historical scope matrix with D-A–D-F Business Owner approvals and a later **BO-M1-06 Business Owner-approved M1-19 scope update dated 15 December 2026**. TA/SA/IA ratification and actual M1-19 smoke result remain pending. Other proposed rows retain their recorded status. **T1 OPEN; M1 OPEN; M2 NOT AUTHORIZED.** See the dated [planning log](planning-decision-log.md) and addendum below.
 
+## Standalone identity scope — Business Owner direction, 16 December 2026
+
+The [M1–M6 roadmap](implementation-roadmap.md) applies D-B to two stages. **M1-07** retains independent JWT validation and trusted tenant/actor, role and permission checks with deny-by-default results. Retain outstanding decisions on applicable local assembled signed-request and MySQL evidence. The proposed non-production adapter adds evidence for explicit selection, fixture isolation, failure on production selection, deterministic attributed actions and negative tests for missing identity, invalid tenant, unauthorized roles, cross-tenant use and self-approval. The [technical requirements](technical-requirements.md#standalone-identity-and-security-boundary) specify the boundary. **M1-24/P8** real issuer, membership, scoped roles, key lifecycle, gateway and negative integration evidence is scheduled for M6 after standalone functional completion. It remains required for protected production access.
+
+Existing rows, evidence gaps, conditions and recorded dispositions apply. The scope decision supplies no new verification, including for M1-19, M1-07 or M1-24, and leaves all M1 controls in force. Legacy reviewer labels are preserved as history. Record current technical/security analysis, evidence and acceptance with the internal roles in the [planning log](planning-decision-log.md). **M1 OPEN / BLOCKED. TI-01 MySQL verification NOT VERIFIED. M2 NOT AUTHORIZED.**
+
 ## 1. Purpose and scope
 
 Reconcile the proposed Gates 0–4 with authorized implementation, actual evidence and production prerequisites. This document proposes scope decisions for human review; it grants no approval, waives no test and authorizes no implementation. Only this document was created. No tests, database connections, Docker operations or Git operations were performed for this task. The retained environment and data were not changed.

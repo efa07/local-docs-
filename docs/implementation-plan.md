@@ -1,5 +1,11 @@
 # Implementation Plan
 
+## Current scope and sequencing — 16 December 2026
+
+Use the [M1–M6 roadmap](implementation-roadmap.md) and [standalone identity requirements](technical-requirements.md#standalone-identity-and-security-boundary). Through M5, plan and verify standalone behavior using the provider-neutral context boundary and an explicitly enabled non-production adapter once separately authorized. M6 owns the actual Keycloak/ERP identity chain. The historical Slice 2 continuation and Slice 3 Gate 0 references to trusted tokens apply to the configuration and work described there. Local M1 trust checks and applicable assembled-path evidence still apply. Actual ERP issuer, membership, scoped roles and gateway evidence are required at M6 before protected production use.
+
+The [M1 scope matrix](m1-acceptance-scope-decision-matrix.md) controls current standalone acceptance. Future placeholder work must preserve the current reject-by-default controls, demonstrate production exclusion and use explicit test actors with caller-supplied identity rejected. Outstanding BO-M1-05 requirements remain in the [technical resolution](m1-technical-decision-resolution.md) and [production prerequisite plan](m1-bo-05-prerequisite-architecture-evidence-plan.md). Keep historical implementation and test records scoped to their revisions. M1 OPEN / BLOCKED. TI-01 MySQL verification NOT VERIFIED. M2 NOT AUTHORIZED. Require a separate release for implementation and verification.
+
 ## Completed milestone: initialization
 
 Create the approved Spring Boot skeleton, Maven wrapper, MySQL and inert RabbitMQ properties, health-only security, isolated tests, and documentation. Do not add business APIs, financial entities, migrations, inter-service integrations, Dockerfile, or Jenkinsfile.

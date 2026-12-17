@@ -546,3 +546,13 @@ Documentation-only recording. No source, test, migration, configuration, databas
 | **BO-M1-05-05 — Implementation boundary** | APPROVED | Prepare a narrow implementation plan only. Application code, tests, migrations and configuration changes require separate authorization after independent architecture review. |
 
 The [implementation plan](m1-bo-05-implementation-authorization-plan.md) awaits independent architecture review by ChatGPT. No implementation or acceptance was authorized. M1 OPEN / BLOCKED. TI-01 MySQL verification NOT VERIFIED. M2 NOT AUTHORIZED.
+
+## Business Owner direction — standalone EFS before ERP authentication — 16 December 2026
+
+**Business Owner direction.** Complete EFS as a standalone functional product across all seven approved domains. Defer ERP authentication-service and Keycloak integration until after M5 functional completion. The [roadmap](implementation-roadmap.md) is the current milestone sequence. It places the stable identity boundary and controlled development/test-only adapter in M1 and real ERP identity integration in M6.
+
+The direction resolves any earlier Slice 2 or Slice 3 Gate 0 reading that makes a live ERP issuer or gateway a prerequisite to standalone development. Evidence from a controlled placeholder can establish local controls only. D-B's independent JWT checks, trusted tenant/actor context, deny-by-default authorization, and other M1 evidence obligations are retained. D-B's real trusted issuer, membership, scoped roles, key lifecycle and gateway checks remain prerequisites for protected production access and belong to M6. The BO-M1-05 decisions, exact identity and historical provenance rules, and production-admission stop conditions remain in force. The standalone adapter requires its own scoped design and authorization.
+
+The Business Owner owns scope, material product decisions and final acceptance. ChatGPT provides independent advisory review. Codex inspects and produces evidence and executes only authorized work. Historic specialist and authority labels describe prior records. Outstanding technical, security and operational evidence remains required under the current roles.
+
+**Disposition.** M1 OPEN / BLOCKED. TI-01 MySQL verification NOT VERIFIED. M2 NOT AUTHORIZED. Existing open items and evidence requirements remain. The 81 BO-M1-05 acceptance cases remain NOT RUN. This entry records documentation direction only.

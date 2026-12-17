@@ -12,6 +12,11 @@
 | BO-M1-05 architecture decision proposal | Defined the issuer/subject contract, original maker provenance, publication validation and 16 acceptance scenarios for independent review. All cases remain unexecuted. |
 | BO-M1-05 Business Owner decision package | Presented five pending choices on identity compatibility, issuer continuity, historical drafts, delegation and the first implementation slice. |
 | 16 December 2026 — BO-M1-05 approvals | Recorded Efa’s five approvals and linked the focused implementation plan for independent review. Implementation and verification remain unreleased. |
+| Standalone sequencing clarification, 16 December 2026 | Recorded the split between local identity controls and M6 production identity integration. BO-M1-05 decisions and evidence requirements remain. |
+
+## Current sequencing — 16 December 2026
+
+The [Business Owner's roadmap direction](implementation-roadmap.md) separates standalone identity controls (M1–M5) from actual ERP authentication (M6). The future non-production adapter must produce trusted, exact, tenant-scoped actor attribution and preserve the control dependencies in the sequence below. It cannot establish production issuer compatibility, authoritative enrollment or source provenance for historical records. Production prerequisites, the five BO-M1-05 approvals, the reviewed BO-M1-05 implementation-plan revision, and the 81 NOT RUN cases are retained. Define and authorize the placeholder design separately. M1 OPEN / BLOCKED. TI-01 MySQL verification NOT VERIFIED. M2 NOT AUTHORIZED.
 
 ## Governance and evidence
 
