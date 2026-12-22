@@ -1,0 +1,23 @@
+# Proposed restore topology
+
+This is a proposed execution topology requiring Efa Tariku's separate authorization. No target, account, host or credential is assigned. All operations below remain unexecuted.
+
+| Logical target | Required isolation | Starting state and purpose |
+|---|---|---|
+| Clean | Dedicated disposable instance and storage | Verified empty V3 business schema; rehearse table migration and separate trigger installations. |
+| Populated | Separate disposable instance and storage | Synthetic populated V3 baseline; preserve all historical subjects, pending states and BLOB bytes through upgrade. |
+| Interruption | Separate disposable instance and storage | Known synthetic V3 checkpoint; inject one authorized interruption at each selected DDL/installation phase. |
+| Restore | Fourth separate disposable instance and storage | Initially empty. Used in two sequential phases with explicitly authorized reinitialization between phases. |
+
+This selects the four-instance model already expected by the R2 offline inventory. Baseline and post-migration restore validations share the Restore instance only through a separately approved destructive reset. They never share a populated database concurrently. The existing R2 checker expects an empty restore target; capture a fresh empty-state observation before each phase. Check instance UUID, TLS endpoint, schema, storage identity and exclusion of retained acceptance resources independently on every operation. No physical identifier is invented here.
+
+1. Obtain Efa's authorization for allocation, baseline initialization, synthetic fixture loading, backups, both restore phases, interruption injections, teardown and any reset. Identify responsible operators and independent observers. Preserve the original acceptance environment.
+2. Fence all four targets. Establish verified V3 baselines on Clean, Populated and Interruption. Record history, schema, indexes, grants, row counts and exact historical data. Create the authorized consistent baseline backup from Populated and retain its digest and custody record.
+3. Verify Restore is independently empty, then restore that baseline backup. Compare V3 history, schema, nine-FK baseline, data and BLOB bytes. Retain the complete observations before any reset. Failure blocks dependent migration work until resolved under a separately reviewed recovery decision.
+4. On separately authorized Clean and Populated, rehearse R2 DDL and separate installations with the approved definer and executor boundary. On Interruption, inject only the authorized failures and preserve each partial state. Repeat scenarios only after an explicitly approved state-specific repair or reset.
+5. Create the authorized consistent post-migration backup from the successfully verified Populated target. Retain all schema/data/history and separate definer-account/grant evidence. A database backup alone cannot establish restored effective privileges.
+6. Before reusing Restore, obtain explicit destructive reinitialization authorization naming that exact target, the baseline validation evidence already retained, the approved empty-state procedure and the independent observer. Fence and drain it, remove only the authorized disposable restored state, and verify the empty inventory again. Retain the logical-target identity history if the procedure replaces the instance and changes its UUID; approve the new identity before use.
+7. Restore the post-migration backup into the now-verified empty target. Provision locked definers and restore reviewed privileges only within separate authorization. Verify all trigger bodies/definers, history, constraints, exact bytes and positive/negative scenarios. No restorer-owned or orphan trigger may substitute for the intended definer.
+8. Retain evidence and complete independent review. Target disposal and deletion of backups or volumes require their own explicit scope and retention clearance.
+
+Destructive actions requiring explicit authorization are the reset between restore phases, any interruption-target reset/rebuild, failure-recovery replacement of a populated target, and final disposal. Each requires exact target/storage identity, writer isolation, retained before-state evidence, independent confirmation of scope and a recovery plan. Unknown identity, active writers, incomplete backup/restore comparison, unretained evidence or unknown partial DDL causes STOP. A five-instance alternative with separate baseline/post-migration restore instances would require a revised approved inventory and checker protocol; this supplement does not introduce it.

@@ -1,0 +1,135 @@
+[
+  {
+    "original": "docs/implementation-plan.md",
+    "snapshot": "source-snapshot/docs/implementation-plan.md",
+    "sha256": "2b45e74d5ea6c9fd1bf001d61acacbc500d85568dcf3e790d3956c61c416388b",
+    "size_bytes": 36235,
+    "relevant_lines": "15-19"
+  },
+  {
+    "original": "docs/m1-bo-05-candidate-tenant-enrollment-provider-dossier.md",
+    "snapshot": "source-snapshot/docs/m1-bo-05-candidate-tenant-enrollment-provider-dossier.md",
+    "sha256": "e6f92013995df43b9d642073ed9bfaba31593d43b3de46a84445c9ae93ae55af",
+    "size_bytes": 32228,
+    "relevant_lines": "26-41,47-51"
+  },
+  {
+    "original": "docs/m1-bo-05-implementation-authorization-plan.md",
+    "snapshot": "source-snapshot/docs/m1-bo-05-implementation-authorization-plan.md",
+    "sha256": "26b226d13f1b8213c86b31bcded429f948c18ba6235b0e637dc2fcb4db954b15",
+    "size_bytes": 121059,
+    "relevant_lines": "56-58,250,353"
+  },
+  {
+    "original": "docs/m1-bo-05-prerequisite-architecture-evidence-plan.md",
+    "snapshot": "source-snapshot/docs/m1-bo-05-prerequisite-architecture-evidence-plan.md",
+    "sha256": "d44556f591df51d71ddd2cdbefc52a3924172d02a4a78b531cc57fcee0381bc5",
+    "size_bytes": 48550,
+    "relevant_lines": "65"
+  },
+  {
+    "original": "docs/m1-bo-05-verification-milestone-classification.md",
+    "snapshot": "source-snapshot/docs/m1-bo-05-verification-milestone-classification.md",
+    "sha256": "20563d62462a520209bac7581562ff6599c35a33070c07b0f433cc5212a20ce0",
+    "size_bytes": 39508,
+    "relevant_lines": "60"
+  },
+  {
+    "original": "pom.xml",
+    "snapshot": "source-snapshot/pom.xml",
+    "sha256": "aa7bbae841175c6a8567ee4fd690ca7c00cffbf8ee3a30993948d561ea2840df",
+    "size_bytes": 4202,
+    "relevant_lines": "Whole file or path-specific cite in issuer-compatibility.md"
+  },
+  {
+    "original": "src/main/java/com/saas/employeefinance/config/SecurityConfig.java",
+    "snapshot": "source-snapshot/src/main/java/com/saas/employeefinance/config/SecurityConfig.java",
+    "sha256": "dcfd7b058aa07ee1be4e3e56904b3c8c734399ba83084b1ee15a448f78a719d9",
+    "size_bytes": 8554,
+    "relevant_lines": "95-135"
+  },
+  {
+    "original": "src/main/java/com/saas/employeefinance/security/ActiveTenantClaims.java",
+    "snapshot": "source-snapshot/src/main/java/com/saas/employeefinance/security/ActiveTenantClaims.java",
+    "sha256": "75e64fecfdb4601596987567b117ea65589c739371fb14dc53cb7724bcd941d1",
+    "size_bytes": 2284,
+    "relevant_lines": "18-35"
+  },
+  {
+    "original": "src/main/java/com/saas/employeefinance/security/ActiveTenantProperties.java",
+    "snapshot": "source-snapshot/src/main/java/com/saas/employeefinance/security/ActiveTenantProperties.java",
+    "sha256": "e87994c9cfbed2985828d5d707c44b348efbe181517afa625a084630660592d3",
+    "size_bytes": 2064,
+    "relevant_lines": "7-35"
+  },
+  {
+    "original": "src/main/java/com/saas/employeefinance/security/ActorIdentity.java",
+    "snapshot": "source-snapshot/src/main/java/com/saas/employeefinance/security/ActorIdentity.java",
+    "sha256": "cca6399371e3dae653f271e99303540759603033714faaaa95ffb941092bedf3",
+    "size_bytes": 2132,
+    "relevant_lines": "7-42"
+  },
+  {
+    "original": "src/main/java/com/saas/employeefinance/security/ProvisioningManifest.java",
+    "snapshot": "source-snapshot/src/main/java/com/saas/employeefinance/security/ProvisioningManifest.java",
+    "sha256": "f3bf1fe3372c4a13e4fb7207db6e5b6600dc25d25085cd68d5de6fc60ed99f5c",
+    "size_bytes": 9511,
+    "relevant_lines": "81-114,120-155"
+  },
+  {
+    "original": "src/main/java/com/saas/employeefinance/security/TenantSecurityContext.java",
+    "snapshot": "source-snapshot/src/main/java/com/saas/employeefinance/security/TenantSecurityContext.java",
+    "sha256": "ab8d4fe6fb3c3d2dd6e5153aeae61c6971572032651b115557f576c3f19a22a9",
+    "size_bytes": 4406,
+    "relevant_lines": "28-38,58-77"
+  },
+  {
+    "original": "src/main/resources/application.yml",
+    "snapshot": "source-snapshot/src/main/resources/application.yml",
+    "sha256": "aeb80f7e2e09501576816f0b199045093357875c8f898355e2e7f37da4c0b74c",
+    "size_bytes": 1306,
+    "relevant_lines": "Whole file or path-specific cite in issuer-compatibility.md"
+  },
+  {
+    "original": "src/main/resources/db/migration/V1__foundation_marker.sql",
+    "snapshot": "source-snapshot/src/main/resources/db/migration/V1__foundation_marker.sql",
+    "sha256": "4f0dcac23ccf8a824cd8d9502c6cfae43f994634d396480a15d8a213cb8334dd",
+    "size_bytes": 87,
+    "relevant_lines": "Whole file or path-specific cite in issuer-compatibility.md"
+  },
+  {
+    "original": "src/main/resources/db/migration/V2__shared_financial_controls.sql",
+    "snapshot": "source-snapshot/src/main/resources/db/migration/V2__shared_financial_controls.sql",
+    "sha256": "0b0ed8d01176dce7c9594b09dca6421135adce3f1ba9380de624c3a61436a609",
+    "size_bytes": 6642,
+    "relevant_lines": "Whole file or path-specific cite in issuer-compatibility.md"
+  },
+  {
+    "original": "src/main/resources/db/migration/V3__case_sensitive_control_identifiers.sql",
+    "snapshot": "source-snapshot/src/main/resources/db/migration/V3__case_sensitive_control_identifiers.sql",
+    "sha256": "17984f693a9d55ca6979cd92736d83eafb91c861d1afce7e7566f56f6877392f",
+    "size_bytes": 3241,
+    "relevant_lines": "Whole file or path-specific cite in issuer-compatibility.md"
+  },
+  {
+    "original": "src/test/java/com/saas/employeefinance/security/ActiveTenantSecurityTest.java",
+    "snapshot": "source-snapshot/src/test/java/com/saas/employeefinance/security/ActiveTenantSecurityTest.java",
+    "sha256": "ea5f5c58a592d3cc8df799ff87fdccf8fdae5d0f1f3a5c894f846f6b9f7ed73d",
+    "size_bytes": 12741,
+    "relevant_lines": "158-182"
+  },
+  {
+    "original": "src/test/java/com/saas/employeefinance/security/ActorIdentityTest.java",
+    "snapshot": "source-snapshot/src/test/java/com/saas/employeefinance/security/ActorIdentityTest.java",
+    "sha256": "f70cc5fdec98a558f7f7fd422cdf7a4b25525361269ffc9c92be4d08c6e7d622",
+    "size_bytes": 1932,
+    "relevant_lines": "10-35"
+  },
+  {
+    "original": "src/test/java/com/saas/employeefinance/security/ProvisioningManifestTest.java",
+    "snapshot": "source-snapshot/src/test/java/com/saas/employeefinance/security/ProvisioningManifestTest.java",
+    "sha256": "20916948993d878c9ced6a11a803077e0d5a815d1f5647e38ae299866f8a0b53",
+    "size_bytes": 15750,
+    "relevant_lines": "188-221"
+  }
+]

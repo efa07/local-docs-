@@ -1,0 +1,54 @@
+server:
+  port: 9195
+
+spring:
+  application:
+    name: employee-finance-service
+  datasource:
+    url: ${DB_URL:jdbc:mysql://localhost:3306/employee_finance_service}
+    username: ${DB_USERNAME}
+    password: ${DB_PASSWORD}
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    hibernate:
+      ddl-auto: none
+    show-sql: false
+    open-in-view: false
+  rabbitmq:
+    host: ${RABBITMQ_HOST:localhost}
+    port: ${RABBITMQ_PORT:5672}
+    virtual-host: ${RABBITMQ_VIRTUAL_HOST:/}
+    username: ${RABBITMQ_USERNAME:}
+    password: ${RABBITMQ_PASSWORD:}
+    dynamic: false
+    listener:
+      simple:
+        auto-startup: false
+      direct:
+        auto-startup: false
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health
+  endpoint:
+    health:
+      show-details: never
+      show-components: never
+  health:
+    rabbit:
+      enabled: false
+
+efs:
+  security:
+    active-tenant-issuer-trusted: ${EFS_ACTIVE_TENANT_ISSUER_TRUSTED:false}
+    server-url: ${KEYCLOAK_SERVER_URL:}
+    realm: ${KEYCLOAK_REALM:saas-erp}
+    issuer: ${KEYCLOAK_ISSUER_URI:${EFS_ISSUER:}}
+    jwks-uri: ${KEYCLOAK_JWKS_URI:${EFS_JWKS_URI:}}
+    audience: ${KEYCLOAK_AUDIENCE:${EFS_AUDIENCE:}}
+    recognized-roles: ${EFS_RECOGNIZED_ROLES:}
+
+  evidence:
+    max-bytes: ${EFS_EVIDENCE_MAX_BYTES:1048576}

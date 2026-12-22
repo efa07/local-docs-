@@ -1,0 +1,32 @@
+-- Preflight on managed databases: inspect cross-case parent/child relationships and back up before deployment.
+-- MySQL DDL is not transactionally rolled back. This migration never deletes or normalizes data.
+ALTER TABLE policy_draft DROP FOREIGN KEY fk_draft_definition;
+ALTER TABLE policy_version DROP FOREIGN KEY fk_version_definition;
+ALTER TABLE policy_activation DROP FOREIGN KEY fk_activation_version;
+ALTER TABLE policy_draft_revision DROP FOREIGN KEY fk_revision_draft;
+ALTER TABLE evidence_metadata DROP FOREIGN KEY fk_evidence_replaces;
+ALTER TABLE evidence_content DROP FOREIGN KEY fk_evidence_content;
+ALTER TABLE evidence_reference DROP FOREIGN KEY fk_reference_evidence;
+ALTER TABLE correction_link DROP FOREIGN KEY fk_correction_policy;
+ALTER TABLE correction_reversal_guard DROP FOREIGN KEY fk_reversal_correction;
+ALTER TABLE audit_event CONVERT TO CHARACTER SET utf8mb4 COLLATE utf8mb4_bin;
+ALTER TABLE policy_definition CONVERT TO CHARACTER SET utf8mb4 COLLATE utf8mb4_bin;
+ALTER TABLE policy_draft CONVERT TO CHARACTER SET utf8mb4 COLLATE utf8mb4_bin;
+ALTER TABLE policy_version CONVERT TO CHARACTER SET utf8mb4 COLLATE utf8mb4_bin;
+ALTER TABLE policy_activation CONVERT TO CHARACTER SET utf8mb4 COLLATE utf8mb4_bin;
+ALTER TABLE policy_draft_revision CONVERT TO CHARACTER SET utf8mb4 COLLATE utf8mb4_bin;
+ALTER TABLE evidence_metadata CONVERT TO CHARACTER SET utf8mb4 COLLATE utf8mb4_bin;
+ALTER TABLE evidence_content CONVERT TO CHARACTER SET utf8mb4 COLLATE utf8mb4_bin;
+ALTER TABLE evidence_reference CONVERT TO CHARACTER SET utf8mb4 COLLATE utf8mb4_bin;
+ALTER TABLE control_idempotency CONVERT TO CHARACTER SET utf8mb4 COLLATE utf8mb4_bin;
+ALTER TABLE correction_link CONVERT TO CHARACTER SET utf8mb4 COLLATE utf8mb4_bin;
+ALTER TABLE correction_reversal_guard CONVERT TO CHARACTER SET utf8mb4 COLLATE utf8mb4_bin;
+ALTER TABLE policy_draft ADD CONSTRAINT fk_draft_definition FOREIGN KEY (tenant_id,definition_id) REFERENCES policy_definition (tenant_id,definition_id);
+ALTER TABLE policy_version ADD CONSTRAINT fk_version_definition FOREIGN KEY (tenant_id,definition_id) REFERENCES policy_definition (tenant_id,definition_id);
+ALTER TABLE policy_activation ADD CONSTRAINT fk_activation_version FOREIGN KEY (tenant_id,version_id) REFERENCES policy_version (tenant_id,version_id);
+ALTER TABLE policy_draft_revision ADD CONSTRAINT fk_revision_draft FOREIGN KEY (tenant_id,draft_id) REFERENCES policy_draft (tenant_id,draft_id);
+ALTER TABLE evidence_metadata ADD CONSTRAINT fk_evidence_replaces FOREIGN KEY (tenant_id,replaces_id) REFERENCES evidence_metadata (tenant_id,evidence_id);
+ALTER TABLE evidence_content ADD CONSTRAINT fk_evidence_content FOREIGN KEY (tenant_id,evidence_id) REFERENCES evidence_metadata (tenant_id,evidence_id);
+ALTER TABLE evidence_reference ADD CONSTRAINT fk_reference_evidence FOREIGN KEY (tenant_id,evidence_id) REFERENCES evidence_metadata (tenant_id,evidence_id);
+ALTER TABLE correction_link ADD CONSTRAINT fk_correction_policy FOREIGN KEY (tenant_id,policy_version_id) REFERENCES policy_version (tenant_id,version_id);
+ALTER TABLE correction_reversal_guard ADD CONSTRAINT fk_reversal_correction FOREIGN KEY (tenant_id,correction_id) REFERENCES correction_link (tenant_id,correction_id);

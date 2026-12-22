@@ -1,0 +1,1 @@
+-- Foundation marker for deployment-time migration discovery and history verification.
